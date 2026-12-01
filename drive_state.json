@@ -1324,11 +1324,11 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1m8UomLWk8tBLzsTfmHLmuk9LEbjHQ9Ys",
       "latest_files": [
         {
-          "file": "SQP Daily Price List 23.11.2026.pdf",
-          "file_id": "1Mj0cDNP_lY8I8qOrm46PT_W4Q0mLY1qL",
-          "file_url": "https://drive.google.com/file/d/1Mj0cDNP_lY8I8qOrm46PT_W4Q0mLY1qL/view?usp=drivesdk",
-          "modified_at": "2026-11-24T09:23:55.220Z",
-          "price_date": "2026-11-23"
+          "file": "SQP Daily Price List 24.11.2026.pdf",
+          "file_id": "1iYem7vS1LUL1mrrIhZzLoJJWTxCEA5eL",
+          "file_url": "https://drive.google.com/file/d/1iYem7vS1LUL1mrrIhZzLoJJWTxCEA5eL/view?usp=drivesdk",
+          "modified_at": "2026-12-01T08:47:15.329Z",
+          "price_date": "2026-11-24"
         }
       ],
       "old_files": [
@@ -1380,6 +1380,13 @@
           "file_url": "https://drive.google.com/file/d/1AB3n_TmDX9bM_5GkDv7eAP7uUjUBfWJZ/view?usp=drivesdk",
           "modified_at": "2026-10-29T08:43:44.481Z",
           "price_date": "27.10.2026"
+        },
+        {
+          "file": "SQP Daily Price List 23.11.2026.pdf",
+          "file_id": "1Mj0cDNP_lY8I8qOrm46PT_W4Q0mLY1qL",
+          "file_url": "https://drive.google.com/file/d/1Mj0cDNP_lY8I8qOrm46PT_W4Q0mLY1qL/view?usp=drivesdk",
+          "modified_at": "2026-11-24T09:23:55.220Z",
+          "price_date": "2026-11-23"
         }
       ],
       "notes": []
@@ -13630,5 +13637,5 @@
     }
   },
   "errors": [],
-  "published_at": "2026-11-27T18:13:47"
+  "published_at": "2026-12-01T16:50:53"
 }
