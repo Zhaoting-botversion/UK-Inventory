@@ -3473,11 +3473,11 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1ucvvcZX6f4yhQdtS9pMJUhClnKKu9rnR",
       "latest_files": [
         {
-          "file": "The Wilderly Tower Availability List September-2026(1).pdf",
-          "file_id": "1Fu0gTUspLyERhIgzAN7iIVINQmv0_u_g",
-          "file_url": "https://drive.google.com/file/d/1Fu0gTUspLyERhIgzAN7iIVINQmv0_u_g/view?usp=drivesdk",
-          "modified_at": "2026-09-01T10:23:26.496Z",
-          "price_date": ""
+          "file": "The Wilderly Tower Availability List December 2026.pdf",
+          "file_id": "1ThkoQwPbRI9FqcLJMqNgUIh6WxdIK3Ob",
+          "file_url": "https://drive.google.com/file/d/1ThkoQwPbRI9FqcLJMqNgUIh6WxdIK3Ob/view?usp=drivesdk",
+          "modified_at": "2026-12-02T02:58:51.663Z",
+          "price_date": "2026-12-01"
         }
       ],
       "old_files": [
@@ -3494,9 +3494,17 @@
           "file_url": "https://drive.google.com/file/d/1HXcVkZ5Dv7gcl3ObX7CvmYek8ihBUIhn/view?usp=drivesdk",
           "modified_at": "2026-07-29T02:26:08.837Z",
           "price_date": "8 July 2026"
+        },
+        {
+          "file": "The Wilderly Tower Availability List September-2026(1).pdf",
+          "file_id": "1Fu0gTUspLyERhIgzAN7iIVINQmv0_u_g",
+          "file_url": "https://drive.google.com/file/d/1Fu0gTUspLyERhIgzAN7iIVINQmv0_u_g/view?usp=drivesdk",
+          "modified_at": "2026-09-01T10:23:26.496Z",
+          "price_date": ""
         }
       ],
-      "notes": []
+      "notes": [],
+      "public_notice": "交付提示：11B.A.02.06及11B.A.01.02预计2027年12月完成（价单脚注）。"
     },
     "SE18 - Royal Arsenal Riverside": {
       "project": "SE18 - Royal Arsenal Riverside",
@@ -13637,5 +13645,5 @@
     }
   },
   "errors": [],
-  "published_at": "2026-12-01T16:50:53"
+  "published_at": "2026-12-02T11:03:18"
 }
