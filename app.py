@@ -2602,6 +2602,17 @@ def render_units(data: dict, query: dict[str, list[str]] | None = None) -> bytes
         except (TypeError, ValueError):
             return e(value)
 
+    def display_monthly_rent(row: dict) -> str:
+        amount = row.get("rent_number")
+        if amount is None:
+            return display_money_number(None)
+        period = str(row.get("rent_estimate") or "").lower()
+        if re.search(r"\bpa\b|per annum|annual", period):
+            amount /= 12
+        elif re.search(r"\bpw\b|per week|weekly", period):
+            amount *= 52 / 12
+        return display_money_number(amount)
+
     def display_area(row: dict) -> str:
         area = row.get("area_sqft")
         if area:
@@ -2744,7 +2755,7 @@ def render_units(data: dict, query: dict[str, list[str]] | None = None) -> bytes
               <td class="aspect-col">{e(row.get("aspect"))}</td>
               <td class="price-col num">{display_price(row)}</td>
               <td class="psf-col num">{display_money_number(row.get("price_per_sqft"))}</td>
-              <td class="rent-col num">{display_money_number(row.get("rent_number"))}</td>
+              <td class="rent-col num">{display_monthly_rent(row)}</td>
               <td class="yield-col num">{display_percent(row.get("rental_yield"))}</td>
               <td class="change-col">{inventory_change_tag(change_type)}</td>
               <td class="source-col">{source_link}{f'<div class="muted" role="note">{e(project.get("public_notice", ""))}</div>' if project.get("public_notice") else ""}</td>
