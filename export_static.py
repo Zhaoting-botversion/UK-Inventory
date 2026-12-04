@@ -4,6 +4,8 @@ import shutil
 from pathlib import Path
 from urllib.parse import quote
 import app
+from unit_change_engine import DB_PATH
+from savills_december_2026 import apply_inventory
 
 
 SITE_DIR = Path(__file__).resolve().parent / "site"
@@ -38,6 +40,7 @@ def main() -> None:
         shutil.rmtree(SITE_DIR)
     SITE_DIR.mkdir(parents=True)
 
+    apply_inventory(app.DRIVE_STATE_PATH, DB_PATH)
     data = app.build_data()
     write_page("", app.render_dashboard(data))
     write_page("projects", app.render_projects(data, {}))
@@ -46,7 +49,10 @@ def main() -> None:
     write_page("unit-changes", app.render_unit_changes(data, {}))
 
     for project in data["projects"]:
-        write_project_page(project["name"], app.render_project(data, project["name"]))
+        name = project["name"]
+        write_project_page(name, app.render_project(data, name))
+        if name == "W2 - The Newton":
+            write_project_page("SW8 - The Newton", app.render_project(data, name))
 
     (SITE_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
