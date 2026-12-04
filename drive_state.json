@@ -2921,25 +2921,25 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1reTfcDRtTs742bbNjy_saI1UaJMAYO_Y",
       "latest_files": [
         {
-          "file": "Prime Point -  Pricelist - 24th November 2026.pdf",
-          "file_id": "1zhIlniNw0kCX6h_glUDAl1tEJku8JeqN",
-          "file_url": "https://drive.google.com/file/d/1zhIlniNw0kCX6h_glUDAl1tEJku8JeqN/view?usp=drivesdk",
-          "modified_at": "2026-11-27T10:06:59.832Z",
-          "price_date": "2026-11-24"
+          "file": "Prime Point -  Pricelist - 2nd December 2026.pdf",
+          "file_id": "1V2MnvbJQlj4_khpsD5t1SXZPYFZczZOU",
+          "file_url": "https://drive.google.com/file/d/1V2MnvbJQlj4_khpsD5t1SXZPYFZczZOU/view?usp=drivesdk",
+          "modified_at": "2026-12-04T01:27:34.976Z",
+          "price_date": "2026-12-02"
         },
         {
-          "file": "Peninsula Gardens - Agents Pricelist - 25th November 2026(1).pdf",
-          "file_id": "1L84NCyMciy3gVu1iwSUVUMt7BhZTT-vM",
-          "file_url": "https://drive.google.com/file/d/1L84NCyMciy3gVu1iwSUVUMt7BhZTT-vM/view?usp=drivesdk",
-          "modified_at": "2026-11-27T10:06:52.401Z",
-          "price_date": "2026-11-25"
+          "file": "Peninsula Gardens - Agents Pricelist - 2nd December 2026.pdf",
+          "file_id": "1RRRltKSBkcfgPo_-yOYPmg7m1Jz-Quio",
+          "file_url": "https://drive.google.com/file/d/1RRRltKSBkcfgPo_-yOYPmg7m1Jz-Quio/view?usp=drivesdk",
+          "modified_at": "2026-12-04T01:27:25.909Z",
+          "price_date": "2026-12-02"
         },
         {
-          "file": "Peninsula Riverfront Agents Pricelist - 24th November 2026.pdf",
-          "file_id": "1lGUJ8fFW9WIWYIdqIo3aJ0q9vNmFTi2E",
-          "file_url": "https://drive.google.com/file/d/1lGUJ8fFW9WIWYIdqIo3aJ0q9vNmFTi2E/view?usp=drivesdk",
-          "modified_at": "2026-11-27T10:06:44.048Z",
-          "price_date": "2026-11-24"
+          "file": "Peninsula Riverfront Agents Pricelist - 2nd December 2026.pdf",
+          "file_id": "12If1CHqeYssbJpnGmEUDSy13v7XDXLPi",
+          "file_url": "https://drive.google.com/file/d/12If1CHqeYssbJpnGmEUDSy13v7XDXLPi/view?usp=drivesdk",
+          "modified_at": "2026-12-04T01:27:17.995Z",
+          "price_date": "2026-12-02"
         }
       ],
       "old_files": [
@@ -3033,6 +3033,27 @@
           "file_url": "https://drive.google.com/file/d/1s4AB68a3H9sqMDLOhKU1lqjRVTyxxP7R/view?usp=drivesdk",
           "modified_at": "2026-07-29T01:42:50.948Z",
           "price_date": "July 2026"
+        },
+        {
+          "file": "Peninsula Riverfront Agents Pricelist - 24th November 2026.pdf",
+          "file_id": "1lGUJ8fFW9WIWYIdqIo3aJ0q9vNmFTi2E",
+          "file_url": "https://drive.google.com/file/d/1lGUJ8fFW9WIWYIdqIo3aJ0q9vNmFTi2E/view?usp=drivesdk",
+          "modified_at": "2026-11-27T10:06:44.048Z",
+          "price_date": "2026-11-24"
+        },
+        {
+          "file": "Peninsula Gardens - Agents Pricelist - 25th November 2026(1).pdf",
+          "file_id": "1L84NCyMciy3gVu1iwSUVUMt7BhZTT-vM",
+          "file_url": "https://drive.google.com/file/d/1L84NCyMciy3gVu1iwSUVUMt7BhZTT-vM/view?usp=drivesdk",
+          "modified_at": "2026-11-27T10:06:52.401Z",
+          "price_date": "2026-11-25"
+        },
+        {
+          "file": "Prime Point -  Pricelist - 24th November 2026.pdf",
+          "file_id": "1zhIlniNw0kCX6h_glUDAl1tEJku8JeqN",
+          "file_url": "https://drive.google.com/file/d/1zhIlniNw0kCX6h_glUDAl1tEJku8JeqN/view?usp=drivesdk",
+          "modified_at": "2026-11-27T10:06:59.832Z",
+          "price_date": "2026-11-24"
         }
       ],
       "notes": []
@@ -13645,5 +13666,5 @@
     }
   },
   "errors": [],
-  "published_at": "2026-12-02T11:03:18"
+  "published_at": "2026-12-04T09:36:34"
 }
