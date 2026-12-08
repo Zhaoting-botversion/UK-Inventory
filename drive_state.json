@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-08T11:46:59",
+  "synced_at": "2026-12-08T12:05:23",
   "source": "savills_authenticated_october_2026",
   "root_folder_id": "1N6AyuqZwdXY8MA14W_F4i-iP0COvFzCR",
   "root_folder_url": "https://drive.google.com/drive/folders/1N6AyuqZwdXY8MA14W_F4i-iP0COvFzCR",
@@ -397,6 +397,13 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1R-mGQx5WiPkpHVo0h8thVMC8LnqucO5a",
       "latest_files": [
         {
+          "file": "Saffron Private Price list 06.12.2026.pdf",
+          "file_id": "1u_5qHTcmHZRQRWBoMi7hnLin4FfueIJk",
+          "file_url": "https://drive.google.com/file/d/1u_5qHTcmHZRQRWBoMi7hnLin4FfueIJk/view?usp=drivesdk",
+          "modified_at": "2026-12-08T04:05:07.318Z",
+          "price_date": "2026-12-06"
+        },
+        {
           "file": "London Dock G4 - Chime Gardens 06.12.26.pdf",
           "file_id": "1tmmz68DdDbktKDVWWu9vTDezPlvcU-xS",
           "file_url": "https://drive.google.com/file/d/1tmmz68DdDbktKDVWWu9vTDezPlvcU-xS/view?usp=drivesdk",
@@ -451,13 +458,6 @@
           "file_url": "https://drive.google.com/file/d/1XMx8aPtv7IFYthwpLNmz5FS5oGo3Ewkm/view?usp=drivesdk",
           "modified_at": "2026-10-29T08:42:00.395Z",
           "price_date": "28.10.26"
-        },
-        {
-          "file": "Saffron Private Price list 30.08.2026.pdf",
-          "file_id": "1am_71iSTUhXjGCTK-5gQn5cfJTMqxq9_",
-          "file_url": "https://drive.google.com/file/d/1am_71iSTUhXjGCTK-5gQn5cfJTMqxq9_/view?usp=drivesdk",
-          "modified_at": "2026-08-31T03:11:29.292Z",
-          "price_date": "30.08.2026"
         }
       ],
       "old_files": [
@@ -1027,6 +1027,13 @@
           "file_url": "https://drive.google.com/file/d/14lN5K7wie45UJsd_Ugc9Ig88fjJC7wif/view?usp=drivesdk",
           "modified_at": "2026-05-07T02:22:35.000Z",
           "price_date": "06.05.26"
+        },
+        {
+          "file": "Saffron Private Price list 30.08.2026.pdf",
+          "file_id": "1am_71iSTUhXjGCTK-5gQn5cfJTMqxq9_",
+          "file_url": "https://drive.google.com/file/d/1am_71iSTUhXjGCTK-5gQn5cfJTMqxq9_/view?usp=drivesdk",
+          "modified_at": "2026-08-31T03:11:29.292Z",
+          "price_date": "30.08.2026"
         }
       ],
       "notes": []
@@ -11034,11 +11041,11 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1Kfq4zXJQa9wBMB6BB5jN058W9-3a67qy",
       "latest_files": [
         {
-          "file": "CN Grand Union - Peninsula House Price List - 28.10.26.pdf",
-          "file_id": "1FCz0-SJ77HocAwe2F0swGYegVybvemPg",
-          "file_url": "https://drive.google.com/file/d/1FCz0-SJ77HocAwe2F0swGYegVybvemPg/view?usp=drivesdk",
-          "modified_at": "2026-10-29T08:39:14.805Z",
-          "price_date": "28.10.26"
+          "file": "CN Grand Union - Peninsula House Price List - 05.12.26.pdf",
+          "file_id": "18synY1pjosRoZ64jBgfsQolsOw776nGa",
+          "file_url": "https://drive.google.com/file/d/18synY1pjosRoZ64jBgfsQolsOw776nGa/view?usp=drivesdk",
+          "modified_at": "2026-12-08T04:05:10.499Z",
+          "price_date": "2026-12-05"
         }
       ],
       "old_files": [
@@ -11153,6 +11160,13 @@
           "file_url": "https://drive.google.com/file/d/1lC_u1Xm4sb3DbQoyMScz7JoL39SJ8BAK/view?usp=drivesdk",
           "modified_at": "2026-05-28T03:53:51.892Z",
           "price_date": "26-05-28"
+        },
+        {
+          "file": "CN Grand Union - Peninsula House Price List - 28.10.26.pdf",
+          "file_id": "1FCz0-SJ77HocAwe2F0swGYegVybvemPg",
+          "file_url": "https://drive.google.com/file/d/1FCz0-SJ77HocAwe2F0swGYegVybvemPg/view?usp=drivesdk",
+          "modified_at": "2026-10-29T08:39:14.805Z",
+          "price_date": "28.10.26"
         }
       ],
       "notes": []
@@ -13382,11 +13396,11 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1P09Gcli7-wxH_6x9IOdmV0hOQD7VgT5m",
       "latest_files": [
         {
-          "file": "CN Sutton Garden Square Pricelist 28.10.26.pdf",
-          "file_id": "1MqWguJnSa8Pfe5R9eFo096ayDrRXj8I9",
-          "file_url": "https://drive.google.com/file/d/1MqWguJnSa8Pfe5R9eFo096ayDrRXj8I9/view?usp=drivesdk",
-          "modified_at": "2026-10-29T08:43:55.785Z",
-          "price_date": "28.10.26"
+          "file": "CN Sutton Garden Square Pricelist 05.12.26.pdf",
+          "file_id": "1x_xc6BbrGyMfwioyG9hytybkUhDOUcnb",
+          "file_url": "https://drive.google.com/file/d/1x_xc6BbrGyMfwioyG9hytybkUhDOUcnb/view?usp=drivesdk",
+          "modified_at": "2026-12-08T04:05:14.066Z",
+          "price_date": "2026-12-05"
         },
         {
           "file": "CN Sutton Garden Square Exclusive Price List 29.07.26.pdf",
@@ -13480,6 +13494,13 @@
           "file_url": "https://drive.google.com/file/d/1eJfc-MQnAAhgsXG1Eo4ZOIC5xl0o-Shz/view?usp=drivesdk",
           "modified_at": "2026-05-28T03:54:05.876Z",
           "price_date": "26-05-28"
+        },
+        {
+          "file": "CN Sutton Garden Square Pricelist 28.10.26.pdf",
+          "file_id": "1MqWguJnSa8Pfe5R9eFo096ayDrRXj8I9",
+          "file_url": "https://drive.google.com/file/d/1MqWguJnSa8Pfe5R9eFo096ayDrRXj8I9/view?usp=drivesdk",
+          "modified_at": "2026-10-29T08:43:55.785Z",
+          "price_date": "28.10.26"
         }
       ],
       "notes": []
@@ -13918,8 +13939,28 @@
         }
       ],
       "old_files": []
+    },
+    "NW9 - Silkstream": {
+      "project": "NW9 - Silkstream",
+      "city": "Outer London",
+      "developer": "Berkeley Group",
+      "folder_id": "1T-5-1pE8nnysqulbkc11-a0oxIroPT1K",
+      "folder_url": "https://drive.google.com/drive/folders/1T-5-1pE8nnysqulbkc11-a0oxIroPT1K",
+      "price_folder_id": "1roWVuyfBcwbPMmHWM46sN-GP6TSt1qDw",
+      "price_folder_url": "https://drive.google.com/drive/folders/1roWVuyfBcwbPMmHWM46sN-GP6TSt1qDw",
+      "path": "UK 英国 / Outer London 外伦敦 / Barnet 巴尼特 / NW9 - Silkstream",
+      "latest_files": [
+        {
+          "file": "The Elmont - Exclusive Preview Customer Price List 05.12.26.pdf",
+          "file_id": "1wQv9ZSjl7V3OT55q5KvQtKV_k3fuPOTS",
+          "file_url": "https://drive.google.com/file/d/1wQv9ZSjl7V3OT55q5KvQtKV_k3fuPOTS/view?usp=drivesdk",
+          "modified_at": "2026-12-08T04:05:21.887Z",
+          "price_date": "2026-12-05"
+        }
+      ],
+      "old_files": []
     }
   },
   "errors": [],
-  "published_at": "2026-12-08T11:51:36"
+  "published_at": "2026-12-08T12:05:23"
 }
