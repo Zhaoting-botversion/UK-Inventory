@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-08T03:07:58.577348+00:00",
+  "synced_at": "2026-12-08T11:46:59",
   "source": "savills_authenticated_october_2026",
   "root_folder_id": "1N6AyuqZwdXY8MA14W_F4i-iP0COvFzCR",
   "root_folder_url": "https://drive.google.com/drive/folders/1N6AyuqZwdXY8MA14W_F4i-iP0COvFzCR",
@@ -1455,6 +1455,20 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1CngMEvYFTn9OgQFX-Xk8gWu36YKEFr8B",
       "latest_files": [
         {
+          "file": "RV-ready to move in-Westwood Building 07.12.pdf",
+          "file_id": "1BEbrW3_qKmMqdoVTlXVuBMW2vCKDA3tQ",
+          "file_url": "https://drive.google.com/file/d/1BEbrW3_qKmMqdoVTlXVuBMW2vCKDA3tQ/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:46:48.225Z",
+          "price_date": "2026-12-07"
+        },
+        {
+          "file": "RV-ready to move in-The Wright Building 07.12.pdf",
+          "file_id": "14LyT_kn0BB0rrFA4ogSn_p7zFkw317A7",
+          "file_url": "https://drive.google.com/file/d/14LyT_kn0BB0rrFA4ogSn_p7zFkw317A7/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:46:44.990Z",
+          "price_date": "2026-12-07"
+        },
+        {
           "file": "RV-Ready to move in-Wright Building 23.11.pdf",
           "file_id": "12VO4AUBkh9m5FH0rFmgZeRL_-6a9eiQ-",
           "file_url": "https://drive.google.com/file/d/12VO4AUBkh9m5FH0rFmgZeRL_-6a9eiQ-/view?usp=drivesdk",
@@ -1697,6 +1711,20 @@
       "old_price_folder_id": "1UC4AKCtfJ-9wpgVCa1_LAcVnEvnai3bF",
       "old_price_folder_url": "https://drive.google.com/drive/folders/1UC4AKCtfJ-9wpgVCa1_LAcVnEvnai3bF",
       "latest_files": [
+        {
+          "file": "Bow Green- Ready to move in-Core B Pricelist 04.12.26.pdf",
+          "file_id": "1G2VnySLrJNX5V_0B3BYu0e5WvAr5b7qB",
+          "file_url": "https://drive.google.com/file/d/1G2VnySLrJNX5V_0B3BYu0e5WvAr5b7qB/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:46:41.826Z",
+          "price_date": "2026-12-04"
+        },
+        {
+          "file": "Bow Green-Ready to move in- Core C Pricelist - 04.12.2026.pdf",
+          "file_id": "1XUQ8dUoFDawKPwCZWJ81gHnfAjAerYTM",
+          "file_url": "https://drive.google.com/file/d/1XUQ8dUoFDawKPwCZWJ81gHnfAjAerYTM/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:46:21.651Z",
+          "price_date": "2026-12-04"
+        },
         {
           "file": "Bow Green-Ready to move in-Core C Pricelist - 20.11.2026.pdf",
           "file_id": "1xG4W_854mF5DrotRI5pApwsOSongG_bd",
@@ -7385,6 +7413,27 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1znxe0Q7J-C8_ln-QqgwEp9tJ9r6f1SjI",
       "latest_files": [
         {
+          "file": "OKRP- 1 & 2 Bed - Price List (Hyperlinked) - 06.12.2026.pdf",
+          "file_id": "1IJTajRjU3vNR6vogXczsEZ973d1A8PGk",
+          "file_url": "https://drive.google.com/file/d/1IJTajRjU3vNR6vogXczsEZ973d1A8PGk/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:46:38.759Z",
+          "price_date": "2026-12-06"
+        },
+        {
+          "file": "OKRP - 3 Bed - Price List -(Hyperlinked)-  06.12.2026.pdf",
+          "file_id": "1FGou5uxVDXl3KGYyMYNF9LwxOGIUfly5",
+          "file_url": "https://drive.google.com/file/d/1FGou5uxVDXl3KGYyMYNF9LwxOGIUfly5/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:46:35.742Z",
+          "price_date": "2026-12-06"
+        },
+        {
+          "file": "KRP - The Charlton - Price List (Hyperlinked) - 06.12.2026.pdf",
+          "file_id": "1w-FztOe2AonlZ_1sDBlNdl65L3maZZVU",
+          "file_url": "https://drive.google.com/file/d/1w-FztOe2AonlZ_1sDBlNdl65L3maZZVU/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:46:32.669Z",
+          "price_date": "2026-12-06"
+        },
+        {
           "file": "OKRP- 1 & 2 Bed - Price List (Hyperlinked) - 22.11.2026.pdf",
           "file_id": "1Jm2KLj-NfsSrU_ujV7XOIwOlpQnRtgyo",
           "file_url": "https://drive.google.com/file/d/1Jm2KLj-NfsSrU_ujV7XOIwOlpQnRtgyo/view?usp=drivesdk",
@@ -8113,6 +8162,20 @@
       "old_price_folder_id": "1bakBWQEwoWkgxHT7G_Jj83rSMXQw8mse",
       "old_price_folder_url": "https://drive.google.com/drive/folders/1bakBWQEwoWkgxHT7G_Jj83rSMXQw8mse",
       "latest_files": [
+        {
+          "file": "White City Living Price List - Solaris Two 02.12.26.pdf",
+          "file_id": "1rneYs7DU6KGiktLF4-f9typY4mlwjsxf",
+          "file_url": "https://drive.google.com/file/d/1rneYs7DU6KGiktLF4-f9typY4mlwjsxf/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:46:29.394Z",
+          "price_date": "2026-12-02"
+        },
+        {
+          "file": "White City Living Price List - Ready to move in - Solaris One__ 05.12.26 1.pdf",
+          "file_id": "14xtr9nKwVaoiRnwF2CDtySQWVGo4cmW8",
+          "file_url": "https://drive.google.com/file/d/14xtr9nKwVaoiRnwF2CDtySQWVGo4cmW8/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:46:25.287Z",
+          "price_date": "2026-12-05"
+        },
         {
           "file": "White City Living-Ready to Move in- Price List - Solaris One -18.11.26.pdf",
           "file_id": "1uqA5__ZPbzMBOI3oX5fUhCUPEpqkgkJR",
@@ -9550,6 +9613,13 @@
       "old_price_folder_id": "1YK59fwQXv1YjnuBglDeFwvtK187XTO09",
       "old_price_folder_url": "https://drive.google.com/drive/folders/1YK59fwQXv1YjnuBglDeFwvtK187XTO09",
       "latest_files": [
+        {
+          "file": "EBV Price List - 06.12.2026.pdf",
+          "file_id": "1rqphYqSqwUQdYVGvabJET8TpR5ReywoP",
+          "file_url": "https://drive.google.com/file/d/1rqphYqSqwUQdYVGvabJET8TpR5ReywoP/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:46:51.271Z",
+          "price_date": "2026-12-06"
+        },
         {
           "file": "EBV Price List .pdf",
           "file_id": "19mPoy6EkRP9fyLIF9fv_DLI84Uo4V1Dh",
@@ -11844,6 +11914,27 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/17TJ0VwW1PbK_KDEZtkIh8u8d1NBKzKVj",
       "latest_files": [
         {
+          "file": "Mansion House Price List 03.12.2026.pdf",
+          "file_id": "1_NkE6C8k5mumfEKdvLj9iiAt_GzZzs_V",
+          "file_url": "https://drive.google.com/file/d/1_NkE6C8k5mumfEKdvLj9iiAt_GzZzs_V/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:46:18.539Z",
+          "price_date": "2026-12-03"
+        },
+        {
+          "file": "Royal Mews Price List 03.12.2026.pdf",
+          "file_id": "1sjF1zjjPUxsya3bStMzezYHtu_eHzmwt",
+          "file_url": "https://drive.google.com/file/d/1sjF1zjjPUxsya3bStMzezYHtu_eHzmwt/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:46:15.051Z",
+          "price_date": "2026-12-03"
+        },
+        {
+          "file": "Trent Park - Combined Pricelist 03.12.2026.pdf",
+          "file_id": "1RsOfW5BUfEuT964LWLfF4m7uJOd3EeoU",
+          "file_url": "https://drive.google.com/file/d/1RsOfW5BUfEuT964LWLfF4m7uJOd3EeoU/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:46:11.368Z",
+          "price_date": "2026-12-03"
+        },
+        {
           "file": "Trent Park - Combined Pricelist 23.10.2026.pdf",
           "file_id": "1BgW8PJc5veTpqj4ypNd4K4SAnMxwCg8L",
           "file_url": "https://drive.google.com/file/d/1BgW8PJc5veTpqj4ypNd4K4SAnMxwCg8L/view?usp=drivesdk",
@@ -13803,8 +13894,32 @@
         "暂无开发商正式价单：报价及库存为用户提供，原报价日期未提供；单套报价记录不伪作开发商价单或历史价格版本。",
         "户型图核实：Hobart Building，两房，室内 78.5平方米 / 845平方英尺，私人花园 32.1平方米 / 346平方英尺。"
       ]
+    },
+    "SG13 - Hertford Locks": {
+      "project": "SG13 - Hertford Locks",
+      "city": "Hertfordshire",
+      "developer": "Berkeley Group",
+      "price_folder_id": "1DaWm5M_fwa5ENq8gpZc6GprIHi_bRhsb",
+      "folder_id": "1huj_phV8Nv7q_9e1jCQFFyntQsb2fvL5",
+      "latest_files": [
+        {
+          "file": "Hertford Locks Townhouse CN price list 06.12.26.pdf",
+          "file_id": "1-ZDi7BrrEROyiecWpffU95UxRVU05k9p",
+          "file_url": "https://drive.google.com/file/d/1-ZDi7BrrEROyiecWpffU95UxRVU05k9p/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:46:57.483Z",
+          "price_date": "2026-12-06"
+        },
+        {
+          "file": "Hertford Overseas CN Pricelist Apartments 06.12.26.pdf",
+          "file_id": "1mB52RbCSuI75OFe926y7pQHUaQH_dGcv",
+          "file_url": "https://drive.google.com/file/d/1mB52RbCSuI75OFe926y7pQHUaQH_dGcv/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:46:54.444Z",
+          "price_date": "2026-12-06"
+        }
+      ],
+      "old_files": []
     }
   },
   "errors": [],
-  "published_at": "2026-12-08T11:27:00"
+  "published_at": "2026-12-08T11:51:36"
 }
