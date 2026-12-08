@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-10-30T06:53:59+00:00",
+  "synced_at": "2026-12-08T03:07:58.577348+00:00",
   "source": "savills_authenticated_october_2026",
   "root_folder_id": "1N6AyuqZwdXY8MA14W_F4i-iP0COvFzCR",
   "root_folder_url": "https://drive.google.com/drive/folders/1N6AyuqZwdXY8MA14W_F4i-iP0COvFzCR",
@@ -75,6 +75,20 @@
       "old_price_folder_id": "1_pbX52-MbuVvjiw5rLGo1QQq9DLwE5hG",
       "old_price_folder_url": "https://drive.google.com/drive/folders/1_pbX52-MbuVvjiw5rLGo1QQq9DLwE5hG",
       "latest_files": [
+        {
+          "file": "(CN Agent) Glasswater Locks Brindley Collection  - 05.12.26.pdf",
+          "file_id": "1bFdGZ3pCe9kxNWRZ2JYo0g3mzV8kWeh5",
+          "file_url": "https://drive.google.com/file/d/1bFdGZ3pCe9kxNWRZ2JYo0g3mzV8kWeh5/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:06:37.165Z",
+          "price_date": "2026-12-05"
+        },
+        {
+          "file": "(CN Agent) Glasswater Locks Phase 1 Price List - 05.12.26.pdf",
+          "file_id": "1Te6vZ0Sl-qWfEybmOmncQy2DnoDdtfFB",
+          "file_url": "https://drive.google.com/file/d/1Te6vZ0Sl-qWfEybmOmncQy2DnoDdtfFB/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:06:28.769Z",
+          "price_date": "2026-12-05"
+        },
         {
           "file": "(CN Agent) Glasswater Locks Phase 1 Price List - 28.10.26.pdf",
           "file_id": "1muHZaEOSSH88-D0EaE_j-YnFrN7WxIzZ",
@@ -382,6 +396,34 @@
       "old_price_folder_id": "1R-mGQx5WiPkpHVo0h8thVMC8LnqucO5a",
       "old_price_folder_url": "https://drive.google.com/drive/folders/1R-mGQx5WiPkpHVo0h8thVMC8LnqucO5a",
       "latest_files": [
+        {
+          "file": "London Dock G4 - Chime Gardens 06.12.26.pdf",
+          "file_id": "1tmmz68DdDbktKDVWWu9vTDezPlvcU-xS",
+          "file_url": "https://drive.google.com/file/d/1tmmz68DdDbktKDVWWu9vTDezPlvcU-xS/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:06:51.280Z",
+          "price_date": "2026-12-06"
+        },
+        {
+          "file": "London Dock G1 - Tranquillity Place 06.12. 26.pdf",
+          "file_id": "1EqAH__8FlteOEld65k_6oCYHhdckfPcf",
+          "file_url": "https://drive.google.com/file/d/1EqAH__8FlteOEld65k_6oCYHhdckfPcf/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:06:45.689Z",
+          "price_date": "2026-12-06"
+        },
+        {
+          "file": "London Dock G3 - Imperial Tower - 06.12.26.pdf",
+          "file_id": "1u55zplL6kX5YIYZmdZnAICxvv7ZyzlYg",
+          "file_url": "https://drive.google.com/file/d/1u55zplL6kX5YIYZmdZnAICxvv7ZyzlYg/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:06:42.838Z",
+          "price_date": "2026-12-06"
+        },
+        {
+          "file": "London Dock G2 - Kingfisher Court - 06.12.26.pdf",
+          "file_id": "1c7r9wXPfMSyPavuSONVkg7sWeZdU4wV-",
+          "file_url": "https://drive.google.com/file/d/1c7r9wXPfMSyPavuSONVkg7sWeZdU4wV-/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:06:31.748Z",
+          "price_date": "2026-12-06"
+        },
         {
           "file": "London Dock G4 - Chime Gardens 28.10.26.pdf",
           "file_id": "1oEve_0pIhSVqMYfG2myUkEzwpIGLS-f_",
@@ -1885,6 +1927,20 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/11TaT_CEC-tlPD6q-kmzv0dJvuyYLWWWT",
       "latest_files": [
         {
+          "file": "The Millhouse Daily Price List 08.12.2026.pdf",
+          "file_id": "1ESD3AZSGauL8HLJxll1mxitUcxUnkDTZ",
+          "file_url": "https://drive.google.com/file/d/1ESD3AZSGauL8HLJxll1mxitUcxUnkDTZ/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:06:59.755Z",
+          "price_date": "2026-12-08"
+        },
+        {
+          "file": "Heron Wharf - Daily Price List 08.12.2026.pdf",
+          "file_id": "1ts7MUq9hUJkanFvb2Slji03FP3IQPzjW",
+          "file_url": "https://drive.google.com/file/d/1ts7MUq9hUJkanFvb2Slji03FP3IQPzjW/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:06:56.988Z",
+          "price_date": "2026-12-08"
+        },
+        {
           "file": "The Millhouse Daily Price List 25.10.2026.pdf",
           "file_id": "1nECDVpybKf3KBCpelPY2KYUOMYrog5Sy",
           "file_url": "https://drive.google.com/file/d/1nECDVpybKf3KBCpelPY2KYUOMYrog5Sy/view?usp=drivesdk",
@@ -2546,6 +2602,13 @@
       "old_price_folder_id": "1pC_FxPcW_dCsvX6-4NGogOHt_yB-zKwQ",
       "old_price_folder_url": "https://drive.google.com/drive/folders/1pC_FxPcW_dCsvX6-4NGogOHt_yB-zKwQ",
       "latest_files": [
+        {
+          "file": "04.12.2026 Bermondsey Place Distribution Price List.pdf",
+          "file_id": "1hImuYAm7NlmIi8oJgTVrKYg2F5HMvdjY",
+          "file_url": "https://drive.google.com/file/d/1hImuYAm7NlmIi8oJgTVrKYg2F5HMvdjY/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:07:21.655Z",
+          "price_date": "2026-12-04"
+        },
         {
           "file": "28.10.2026 Bermondsey Place Distribution Price List.pdf",
           "file_id": "14cbnyFYvkmgPEZH24kXEbQJhBR75dS0w",
@@ -3548,6 +3611,27 @@
       "old_price_folder_id": "16bwwDLJZTFepxs4I1kIQ6_WrYG0Fn5De",
       "old_price_folder_url": "https://drive.google.com/drive/folders/16bwwDLJZTFepxs4I1kIQ6_WrYG0Fn5De",
       "latest_files": [
+        {
+          "file": "RAR – Ready‑to‑Move‑In Homes - Daily Price List - 07.12.26.pdf",
+          "file_id": "1_lm6amBYv4lTWfLq5UnbHdJzhJ-o-AE9",
+          "file_url": "https://drive.google.com/file/d/1_lm6amBYv4lTWfLq5UnbHdJzhJ-o-AE9/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:07:18.729Z",
+          "price_date": "2026-12-07"
+        },
+        {
+          "file": "RAR Lantern Wharf - Daily Price List - 07.12.26.pdf",
+          "file_id": "16EA7ednI2DlFUgM8rspCtcYui2SuFxtD",
+          "file_url": "https://drive.google.com/file/d/16EA7ednI2DlFUgM8rspCtcYui2SuFxtD/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:07:16.070Z",
+          "price_date": "2026-12-07"
+        },
+        {
+          "file": "The Maribor at Royal Arsenal Riverside - Daily Price List -__ 07.12.26.pdf",
+          "file_id": "1JLB46KiHbSUfFSRcc5Cmh1vQuty2JjQD",
+          "file_url": "https://drive.google.com/file/d/1JLB46KiHbSUfFSRcc5Cmh1vQuty2JjQD/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:07:13.464Z",
+          "price_date": "2026-12-07"
+        },
         {
           "file": "The Maribor at Royal Arsenal Riverside - Daily Price List -__ 29.10.26.pdf",
           "file_id": "1YkggWWgTax78gYbwmFnsjt4Xxordubcp",
@@ -10340,6 +10424,13 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/14LFw0gmG8NDT7LoMgl69MniBOZBBedOv",
       "latest_files": [
         {
+          "file": "CN-Highcroft - Price List 04.12.26.pdf",
+          "file_id": "1EfCMuev-JZETGAc8DIIZbWB4JYb2PgUx",
+          "file_url": "https://drive.google.com/file/d/1EfCMuev-JZETGAc8DIIZbWB4JYb2PgUx/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:06:48.517Z",
+          "price_date": "2026-12-04"
+        },
+        {
           "file": "CN-Highcroft - Price List 28.10.2026.pdf",
           "file_id": "1Fw3wi4dXGnuGxkIScmt5mEGO6wOY7GUQ",
           "file_url": "https://drive.google.com/file/d/1Fw3wi4dXGnuGxkIScmt5mEGO6wOY7GUQ/view?usp=drivesdk",
@@ -11371,6 +11462,20 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1sornhI7pmJwHbOdwNQeMhIxBJU-PEd5i",
       "latest_files": [
         {
+          "file": "CN-The Green Quarter - Brickfields Customer Pricelist -__ 05.12.26.pdf",
+          "file_id": "1PJWmhTSsTW3__daHFPdkDpq5A7iSmj7W",
+          "file_url": "https://drive.google.com/file/d/1PJWmhTSsTW3__daHFPdkDpq5A7iSmj7W/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:06:40.075Z",
+          "price_date": "2026-12-05"
+        },
+        {
+          "file": "CN-The Green Quarter - Orien Customer Pricelist -  05.12.26.pdf",
+          "file_id": "1NJQSdWiiAHn2FL9-Oz1ilPD13ICqrxFP",
+          "file_url": "https://drive.google.com/file/d/1NJQSdWiiAHn2FL9-Oz1ilPD13ICqrxFP/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:06:34.445Z",
+          "price_date": "2026-12-05"
+        },
+        {
           "file": "CN-The Green Quarter - Orien Customer Pricelist - 28.10.26.pdf",
           "file_id": "1vwEaqLgz7OyeccMbGiZYU-ERfmUzdQ45",
           "file_url": "https://drive.google.com/file/d/1vwEaqLgz7OyeccMbGiZYU-ERfmUzdQ45/view?usp=drivesdk",
@@ -12120,6 +12225,34 @@
       "old_price_folder_id": "1mM27f0KjVlGM6ZXWgbYi5MQWP63r1MF3",
       "old_price_folder_url": "https://drive.google.com/drive/folders/1mM27f0KjVlGM6ZXWgbYi5MQWP63r1MF3",
       "latest_files": [
+        {
+          "file": "Opal House at Lombard Square - Master Price List 07.12.2026.pdf",
+          "file_id": "1P7U0zSAex2SCE6d1tRc44PDdCHvCIB2g",
+          "file_url": "https://drive.google.com/file/d/1P7U0zSAex2SCE6d1tRc44PDdCHvCIB2g/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:07:10.756Z",
+          "price_date": "2026-12-07"
+        },
+        {
+          "file": "Fero House at Lombard Square - Master Price List 07.12.2026.pdf",
+          "file_id": "1wdXfN6ROZkRhhgk9ydbjt6EN2A0o4YDk",
+          "file_url": "https://drive.google.com/file/d/1wdXfN6ROZkRhhgk9ydbjt6EN2A0o4YDk/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:07:08.016Z",
+          "price_date": "2026-12-07"
+        },
+        {
+          "file": "Myro House at Lombard Square - Master Price List 07.12.2026__ (1).pdf",
+          "file_id": "1WQcBAiAgZSh_qxVw2nk4UKPMPGxw5PNH",
+          "file_url": "https://drive.google.com/file/d/1WQcBAiAgZSh_qxVw2nk4UKPMPGxw5PNH/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:07:05.437Z",
+          "price_date": "2026-12-07"
+        },
+        {
+          "file": "Rosa House at Lombard Square - Master Price List 07.12.2026.pdf",
+          "file_id": "1w-Tbt9CYXZ-k7AY934SuAnp2ZoG8_ikc",
+          "file_url": "https://drive.google.com/file/d/1w-Tbt9CYXZ-k7AY934SuAnp2ZoG8_ikc/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:07:02.621Z",
+          "price_date": "2026-12-07"
+        },
         {
           "file": "Rosa House at Lombard Square - Master Price List 29.10.2026.pdf",
           "file_id": "1P4DS1-TN5j15dlH0b2Rh7nadFJdtFbe4",
@@ -13673,5 +13806,5 @@
     }
   },
   "errors": [],
-  "published_at": "2026-12-05T15:55:08"
+  "published_at": "2026-12-08T11:27:00"
 }
