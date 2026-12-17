@@ -1046,11 +1046,11 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1cY7gSpqeWywUitX9FNnv8rmfhem8iQVx",
       "latest_files": [
         {
-          "file": "25 Cuba Pricelist - 2nd December 2026.pdf",
-          "file_id": "1wKhKpLksZCad1yk5_lHjorY2hufGbjxW",
-          "file_url": "https://drive.google.com/file/d/1wKhKpLksZCad1yk5_lHjorY2hufGbjxW/view?usp=drivesdk",
-          "modified_at": "2026-12-05T07:50:55.232Z",
-          "price_date": "2026-12-02"
+          "file": "25 Cuba Price List 15th December.pdf",
+          "file_id": "1YrDqspqNKREScPFV0Cm6Uqc2JgIuQoeR",
+          "file_url": "https://drive.google.com/file/d/1YrDqspqNKREScPFV0Cm6Uqc2JgIuQoeR/view?usp=drivesdk",
+          "modified_at": "2026-12-17T02:44:26.656Z",
+          "price_date": "2026-12-16"
         }
       ],
       "old_files": [
@@ -1067,9 +1067,17 @@
           "file_url": "https://drive.google.com/file/d/10K7M6e4QxhHOZ0c0LWupZJzdSbbYEmwX/view?usp=drivesdk",
           "modified_at": "2026-11-18T01:29:36.945Z",
           "price_date": "2026-11-16"
+        },
+        {
+          "file": "25 Cuba Pricelist - 2nd December 2026.pdf",
+          "file_id": "1wKhKpLksZCad1yk5_lHjorY2hufGbjxW",
+          "file_url": "https://drive.google.com/file/d/1wKhKpLksZCad1yk5_lHjorY2hufGbjxW/view?usp=drivesdk",
+          "modified_at": "2026-12-05T07:50:55.232Z",
+          "price_date": "2026-12-02"
         }
       ],
-      "notes": []
+      "notes": [],
+      "public_notice": "本版按附件价单记录：Suites最低£462,500（C2901）；邮件正文写£642,500起，与附件不一致，请向开发商确认。文件名为15 December，PDF正文印刷日期为2026年12月16日。未再列出的C2510标为移出库存／待核实，不推断已售。"
     },
     "E14 - 8 Harbord Square - Off market": {
       "project": "E14 - 8 Harbord Square - Off market",
@@ -1145,18 +1153,11 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/14O6LJG6-YwQ2R3tj7zXD1e4AFGUyX8Rn",
       "latest_files": [
         {
-          "file": "Goodluck Hope Price List - November 2026.pdf",
-          "file_id": "16YtjkWZICrKEM0YsAlPUNuCmlDKisQ43",
-          "file_url": "https://drive.google.com/file/d/16YtjkWZICrKEM0YsAlPUNuCmlDKisQ43/view?usp=drivesdk",
-          "modified_at": "2026-11-18T01:29:44.940Z",
-          "price_date": "2026-11-09"
-        },
-        {
-          "file": "Goodluck Hope Price List 16th July 2026.pdf",
-          "file_id": "1VAsqQtYp6bqovkO5atpnueutggwqnItG",
-          "file_url": "https://drive.google.com/file/d/1VAsqQtYp6bqovkO5atpnueutggwqnItG/view?usp=drivesdk",
-          "modified_at": "2026-07-18T01:48:43.555Z",
-          "price_date": "2026-07-16"
+          "file": "Goodluck Hope Price List December 2026.pdf",
+          "file_id": "1sd6GOh7us1Bq_Q9MAHUkGwlqD-GrF44x",
+          "file_url": "https://drive.google.com/file/d/1sd6GOh7us1Bq_Q9MAHUkGwlqD-GrF44x/view?usp=drivesdk",
+          "modified_at": "2026-12-17T02:44:34.319Z",
+          "price_date": "2026-12-04"
         }
       ],
       "old_files": [
@@ -1187,6 +1188,20 @@
           "file_url": "https://drive.google.com/file/d/12yf-u3wTZXOtDUntJOleueX7dhW2XcdF/view?usp=drivesdk",
           "modified_at": "2026-11-03T11:03:31.553Z",
           "price_date": "2026-11-01"
+        },
+        {
+          "file": "Goodluck Hope Price List - November 2026.pdf",
+          "file_id": "16YtjkWZICrKEM0YsAlPUNuCmlDKisQ43",
+          "file_url": "https://drive.google.com/file/d/16YtjkWZICrKEM0YsAlPUNuCmlDKisQ43/view?usp=drivesdk",
+          "modified_at": "2026-11-18T01:29:44.940Z",
+          "price_date": "2026-11-01"
+        },
+        {
+          "file": "Goodluck Hope Price List 16th July 2026.pdf",
+          "file_id": "1VAsqQtYp6bqovkO5atpnueutggwqnItG",
+          "file_url": "https://drive.google.com/file/d/1VAsqQtYp6bqovkO5atpnueutggwqnItG/view?usp=drivesdk",
+          "modified_at": "2026-07-18T01:48:43.555Z",
+          "price_date": "2026-07-16"
         }
       ],
       "notes": []
@@ -6413,18 +6428,11 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/14qO1f8nTnBiqv3Thr6Pl390Oz0Ca4dKs",
       "latest_files": [
         {
-          "file": "The Capston Pricelist October.pdf",
-          "file_id": "1DxBn5MAlbh4DCPGaWcj0hasGjj27KD7f",
-          "file_url": "https://drive.google.com/file/d/1DxBn5MAlbh4DCPGaWcj0hasGjj27KD7f/view?usp=drivesdk",
-          "modified_at": "2026-10-12T07:42:34.944Z",
-          "price_date": ""
-        },
-        {
-          "file": "The Capston Pricelist 26-08-26.pdf",
-          "file_id": "1SKFglQqelXfoE-npCLIvkSEK0Ql6-Q0M",
-          "file_url": "https://drive.google.com/file/d/1SKFglQqelXfoE-npCLIvkSEK0Ql6-Q0M/view?usp=drivesdk",
-          "modified_at": "2026-09-02T09:04:07.775Z",
-          "price_date": "26-08-26"
+          "file": "The Capston Pricelist.pdf",
+          "file_id": "1WZEYnlFFsyllj4k6Za0VPqaQIUtxl7Bj",
+          "file_url": "https://drive.google.com/file/d/1WZEYnlFFsyllj4k6Za0VPqaQIUtxl7Bj/view?usp=drivesdk",
+          "modified_at": "2026-12-17T02:44:51.121Z",
+          "price_date": "2026-12-14"
         }
       ],
       "old_files": [
@@ -6462,9 +6470,24 @@
           "file_url": "https://drive.google.com/file/d/1yZdyGXMbOMw6clTPzhl4GlmIdoUEqKcQ/view?usp=drivesdk",
           "modified_at": "2025-11-29T01:12:11.000Z",
           "price_date": ""
+        },
+        {
+          "file": "The Capston Pricelist October.pdf",
+          "file_id": "1DxBn5MAlbh4DCPGaWcj0hasGjj27KD7f",
+          "file_url": "https://drive.google.com/file/d/1DxBn5MAlbh4DCPGaWcj0hasGjj27KD7f/view?usp=drivesdk",
+          "modified_at": "2026-10-12T07:42:34.944Z",
+          "price_date": ""
+        },
+        {
+          "file": "The Capston Pricelist 26-08-26.pdf",
+          "file_id": "1SKFglQqelXfoE-npCLIvkSEK0Ql6-Q0M",
+          "file_url": "https://drive.google.com/file/d/1SKFglQqelXfoE-npCLIvkSEK0Ql6-Q0M/view?usp=drivesdk",
+          "modified_at": "2026-09-02T09:04:07.775Z",
+          "price_date": "2026-08-26"
         }
       ],
-      "notes": []
+      "notes": [],
+      "public_notice": "本版正文日期为2026年12月14日；S7.04列为可售，旧版S8.04未再列出，其状态待开发商确认，不推断已售。"
     },
     "SW11 - One Clapham Junction - Completion  from Q1-Q3 2025": {
       "project": "SW11 - One Clapham Junction - Completion  from Q1-Q3 2025",
@@ -12878,18 +12901,11 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1aS0nf7r37E10WY7FUdbAexssNwfN_xfn",
       "latest_files": [
         {
-          "file": "The Riverscape Price List - November 2026.pdf",
-          "file_id": "1GEOJFRXfKVDzfxir6MZKh7ZhZQ4BgV_E",
-          "file_url": "https://drive.google.com/file/d/1GEOJFRXfKVDzfxir6MZKh7ZhZQ4BgV_E/view?usp=drivesdk",
-          "modified_at": "2026-11-18T01:29:51.880Z",
-          "price_date": "2026-11-10"
-        },
-        {
-          "file": "The Rivercape Price List - 25th August 2026.pdf",
-          "file_id": "1HxzXIIpP5Dqfi0STCgdHObTIHRwSTk8J",
-          "file_url": "https://drive.google.com/file/d/1HxzXIIpP5Dqfi0STCgdHObTIHRwSTk8J/view?usp=drivesdk",
-          "modified_at": "2026-08-26T03:38:54.625Z",
-          "price_date": "2026-08-25"
+          "file": "The Riverscape Price List - December 2026.pdf",
+          "file_id": "1o7oNY-jQ9X1Nkxky_MQB3dyCgD4R3Kti",
+          "file_url": "https://drive.google.com/file/d/1o7oNY-jQ9X1Nkxky_MQB3dyCgD4R3Kti/view?usp=drivesdk",
+          "modified_at": "2026-12-17T02:44:43.064Z",
+          "price_date": "2026-12-08"
         }
       ],
       "old_files": [
@@ -12913,9 +12929,24 @@
           "file_url": "https://drive.google.com/file/d/1KsIXVqgQsruHX9lzjLiyZ2AS840JFD3D/view?usp=drivesdk",
           "modified_at": "2026-11-03T11:03:28.847Z",
           "price_date": "2026-11-01"
+        },
+        {
+          "file": "The Riverscape Price List - November 2026.pdf",
+          "file_id": "1GEOJFRXfKVDzfxir6MZKh7ZhZQ4BgV_E",
+          "file_url": "https://drive.google.com/file/d/1GEOJFRXfKVDzfxir6MZKh7ZhZQ4BgV_E/view?usp=drivesdk",
+          "modified_at": "2026-11-18T01:29:51.880Z",
+          "price_date": "2026-11-01"
+        },
+        {
+          "file": "The Rivercape Price List - 25th August 2026.pdf",
+          "file_id": "1HxzXIIpP5Dqfi0STCgdHObTIHRwSTk8J",
+          "file_url": "https://drive.google.com/file/d/1HxzXIIpP5Dqfi0STCgdHObTIHRwSTk8J/view?usp=drivesdk",
+          "modified_at": "2026-08-26T03:38:54.625Z",
+          "price_date": "2026-08-25"
         }
       ],
-      "notes": []
+      "notes": [],
+      "public_notice": "本版正文日期为2026年12月8日；带*报价已应用折扣。旧房源E503、G703未再列出，标为移出库存／待核实，不推断已售。"
     },
     "E3 - Oxbow": {
       "project": "E3 - Oxbow",
@@ -14017,5 +14048,5 @@
     }
   },
   "errors": [],
-  "published_at": "2026-12-15T18:34:23"
+  "published_at": "2026-12-17T10:48:58"
 }
