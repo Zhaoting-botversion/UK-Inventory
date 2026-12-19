@@ -1337,18 +1337,11 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1FJTFDytxMsXYazNwh5WzwkMvnNjYdza4",
       "latest_files": [
         {
-          "file": "2026-10-25 - Development 2 - Rivermark - Price List.pdf",
-          "file_id": "1LVR9f2iZWySVEMw-nSZ6eY2Hs_rzJuey",
-          "file_url": "https://drive.google.com/file/d/1LVR9f2iZWySVEMw-nSZ6eY2Hs_rzJuey/view?usp=drivesdk",
-          "modified_at": "2026-11-25T01:49:39.083Z",
-          "price_date": "2026-10-25"
-        },
-        {
-          "file": "RIVERMARK_PRICE_LIST.pdf",
-          "file_id": "1_5H62l3RMWskUpPuwlUU4qugXfnvUaeM",
-          "file_url": "https://drive.google.com/file/d/1_5H62l3RMWskUpPuwlUU4qugXfnvUaeM/view?usp=drivesdk",
-          "modified_at": "2026-08-19T03:53:22.124Z",
-          "price_date": ""
+          "file": "2026-12-07 - Development 2 - Rivermark - Price List.pdf",
+          "file_id": "1bXaDlHDF0sIt9vgR-gkWynGeMhYOa79N",
+          "file_url": "https://drive.google.com/file/d/1bXaDlHDF0sIt9vgR-gkWynGeMhYOa79N/view?usp=drivesdk",
+          "modified_at": "2026-12-19T06:06:55.962Z",
+          "price_date": "2026-12-06"
         }
       ],
       "old_files": [
@@ -1379,9 +1372,24 @@
           "file_url": "https://drive.google.com/file/d/1wbABNNO2Bc402TWLG7qYaobk9akGlosU/view?usp=drivesdk",
           "modified_at": "2026-10-30T06:00:00+00:00",
           "price_date": "2026-10-04"
+        },
+        {
+          "file": "2026-10-25 - Development 2 - Rivermark - Price List.pdf",
+          "file_id": "1LVR9f2iZWySVEMw-nSZ6eY2Hs_rzJuey",
+          "file_url": "https://drive.google.com/file/d/1LVR9f2iZWySVEMw-nSZ6eY2Hs_rzJuey/view?usp=drivesdk",
+          "modified_at": "2026-11-25T01:49:39.083Z",
+          "price_date": "2026-10-25"
+        },
+        {
+          "file": "RIVERMARK_PRICE_LIST.pdf",
+          "file_id": "1_5H62l3RMWskUpPuwlUU4qugXfnvUaeM",
+          "file_url": "https://drive.google.com/file/d/1_5H62l3RMWskUpPuwlUU4qugXfnvUaeM/view?usp=drivesdk",
+          "modified_at": "2026-08-19T03:53:22.124Z",
+          "price_date": ""
         }
       ],
-      "notes": []
+      "notes": [],
+      "public_notice": "文件名为2026-12-07，PDF正文写Current as of 06th of December 2026；按正文记录为2026-12-06。"
     },
     "E14 - South Quay Plaza": {
       "project": "E14 - South Quay Plaza",
@@ -2048,18 +2056,11 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1aWDtSuuAYl3Ggww9prfSlE8XzPoEj4OO",
       "latest_files": [
         {
-          "file": "2026-11-08 - Development 3 - Hertford Mill - Price List.pdf",
-          "file_id": "1FyMVd4SDdRtOXYyId9Z-DRI2dofAtnQG",
-          "file_url": "https://drive.google.com/file/d/1FyMVd4SDdRtOXYyId9Z-DRI2dofAtnQG/view?usp=drivesdk",
-          "modified_at": "2026-11-25T01:49:47.175Z",
-          "price_date": "2026-11-08"
-        },
-        {
-          "file": "HERTFORD MILL BLOCK C 1 BEDROOM PRICE LIST 26.07.26.pdf",
-          "file_id": "1iAWmw-r9McACesqtYhWoz3lVhN7lcBpD",
-          "file_url": "https://drive.google.com/file/d/1iAWmw-r9McACesqtYhWoz3lVhN7lcBpD/view?usp=drivesdk",
-          "modified_at": "2026-08-19T03:53:00.576Z",
-          "price_date": "26.07.26"
+          "file": "2026-11-29 - Development 3 - Hertford Mill - Price List.pdf",
+          "file_id": "11aoxPHse4efe1eS6Pj_Ao4SI7LU4xDcf",
+          "file_url": "https://drive.google.com/file/d/11aoxPHse4efe1eS6Pj_Ao4SI7LU4xDcf/view?usp=drivesdk",
+          "modified_at": "2026-12-19T06:06:48.457Z",
+          "price_date": "2026-11-29"
         },
         {
           "file": "COPPER YARD PRICE LIST.pdf",
@@ -2067,13 +2068,6 @@
           "file_url": "https://drive.google.com/file/d/1hiHaY8B_WvPoHOUBrkPLN1zFiRssp60O/view?usp=drivesdk",
           "modified_at": "2026-08-19T03:52:57.681Z",
           "price_date": ""
-        },
-        {
-          "file": "2026-08-09 - Development 3 - Hertford Mill - Price List.pdf",
-          "file_id": "1pli5d6fbeI9wOL6Ytrc6ZcKTfnu-_4-X",
-          "file_url": "https://drive.google.com/file/d/1pli5d6fbeI9wOL6Ytrc6ZcKTfnu-_4-X/view?usp=drivesdk",
-          "modified_at": "2026-08-11T01:47:03.199Z",
-          "price_date": "26-08-09"
         }
       ],
       "old_files": [
@@ -2139,6 +2133,27 @@
           "file_url": "https://drive.google.com/file/d/1dD74yxAYZwK617ADKBHFe2soD1H3W2Ig/view?usp=drivesdk",
           "modified_at": "2026-10-30T06:00:00+00:00",
           "price_date": "2026-10-20"
+        },
+        {
+          "file": "2026-11-08 - Development 3 - Hertford Mill - Price List.pdf",
+          "file_id": "1FyMVd4SDdRtOXYyId9Z-DRI2dofAtnQG",
+          "file_url": "https://drive.google.com/file/d/1FyMVd4SDdRtOXYyId9Z-DRI2dofAtnQG/view?usp=drivesdk",
+          "modified_at": "2026-11-25T01:49:47.175Z",
+          "price_date": "2026-11-08"
+        },
+        {
+          "file": "HERTFORD MILL BLOCK C 1 BEDROOM PRICE LIST 26.07.26.pdf",
+          "file_id": "1iAWmw-r9McACesqtYhWoz3lVhN7lcBpD",
+          "file_url": "https://drive.google.com/file/d/1iAWmw-r9McACesqtYhWoz3lVhN7lcBpD/view?usp=drivesdk",
+          "modified_at": "2026-08-19T03:53:00.576Z",
+          "price_date": "26.07.26"
+        },
+        {
+          "file": "2026-08-09 - Development 3 - Hertford Mill - Price List.pdf",
+          "file_id": "1pli5d6fbeI9wOL6Ytrc6ZcKTfnu-_4-X",
+          "file_url": "https://drive.google.com/file/d/1pli5d6fbeI9wOL6Ytrc6ZcKTfnu-_4-X/view?usp=drivesdk",
+          "modified_at": "2026-08-11T01:47:03.199Z",
+          "price_date": "26-08-09"
         }
       ],
       "notes": []
@@ -9394,11 +9409,11 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1-UIdax1zCW7q4Rax_3jlNrM4Y2WHhoaF",
       "latest_files": [
         {
-          "file": "2026-W45 - Development 9 - Heatherwood Royal - Price List.pdf",
-          "file_id": "1IcEn6kn27LHRM4_2vWuH7AlbsDVvnSAF",
-          "file_url": "https://drive.google.com/file/d/1IcEn6kn27LHRM4_2vWuH7AlbsDVvnSAF/view?usp=drivesdk",
-          "modified_at": "2026-11-25T01:50:12.600Z",
-          "price_date": "2026-11-04"
+          "file": "2026-12-12 - Development 9 - Heatherwood Royal - Price List.pdf",
+          "file_id": "1BF9RuezVfLVucnamG8mztwW5HoEJYWMD",
+          "file_url": "https://drive.google.com/file/d/1BF9RuezVfLVucnamG8mztwW5HoEJYWMD/view?usp=drivesdk",
+          "modified_at": "2026-12-19T06:07:04.673Z",
+          "price_date": "2026-12-09"
         },
         {
           "file": "Heatherwood Royal - Week 30.pdf",
@@ -9436,9 +9451,17 @@
           "file_url": "https://drive.google.com/file/d/1IAzDIhS0xDWfFWppQCenFd1_Psxnwkj-/view?usp=drivesdk",
           "modified_at": "2026-10-30T06:00:00+00:00",
           "price_date": "2026-W39"
+        },
+        {
+          "file": "2026-W45 - Development 9 - Heatherwood Royal - Price List.pdf",
+          "file_id": "1IcEn6kn27LHRM4_2vWuH7AlbsDVvnSAF",
+          "file_url": "https://drive.google.com/file/d/1IcEn6kn27LHRM4_2vWuH7AlbsDVvnSAF/view?usp=drivesdk",
+          "modified_at": "2026-11-25T01:50:12.600Z",
+          "price_date": "2026-11-04"
         }
       ],
-      "notes": []
+      "notes": [],
+      "public_notice": "文件名标2026-12-12，PDF正文写Created on 09/12/2026 with manual edits；按正文日期记录。优惠以本版原件为准，需开发商确认。"
     },
     "SL6 - Harvest Hill": {
       "project": "SL6 - Harvest Hill",
@@ -9455,11 +9478,11 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1ZzGaJEQLt7pyHUEIy0EeP0En0jzXAObX",
       "latest_files": [
         {
-          "file": "2026-W44 - Development 8 - Harvest Hill - Price List.pdf",
-          "file_id": "1GmUunSD8gEMqBNURnJJ104E6o6_0m-5P",
-          "file_url": "https://drive.google.com/file/d/1GmUunSD8gEMqBNURnJJ104E6o6_0m-5P/view?usp=drivesdk",
-          "modified_at": "2026-11-25T01:50:04.591Z",
-          "price_date": "2026-10-26"
+          "file": "2026-W48 - Development 8 - Harvest Hill - Price List.pdf",
+          "file_id": "1moNs6Sjq3LNaQeewDUSxRcGn8pEDgxFa",
+          "file_url": "https://drive.google.com/file/d/1moNs6Sjq3LNaQeewDUSxRcGn8pEDgxFa/view?usp=drivesdk",
+          "modified_at": "2026-12-19T06:07:20.202Z",
+          "price_date": "2026-11-24"
         },
         {
           "file": "Harvest Hill - Week 33.pdf",
@@ -9504,6 +9527,13 @@
           "file_url": "https://drive.google.com/file/d/1OqYQc96BiC-WlJMPlXeV96XDzZTqMRh7/view?usp=drivesdk",
           "modified_at": "2026-10-30T06:00:00+00:00",
           "price_date": "2026-W43"
+        },
+        {
+          "file": "2026-W44 - Development 8 - Harvest Hill - Price List.pdf",
+          "file_id": "1GmUunSD8gEMqBNURnJJ104E6o6_0m-5P",
+          "file_url": "https://drive.google.com/file/d/1GmUunSD8gEMqBNURnJJ104E6o6_0m-5P/view?usp=drivesdk",
+          "modified_at": "2026-11-25T01:50:04.591Z",
+          "price_date": "2026-10-26"
         }
       ],
       "notes": []
@@ -11036,11 +11066,11 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1lmDGXf4vPBzpT0BFMKRPq1CrDEQ09tEv",
       "latest_files": [
         {
-          "file": "2026-10-13 - Development 7 - The Tramworks - Price List.pdf",
-          "file_id": "1MPezZqimbkGBp2OjLRpgijI-QdYBF6ds",
-          "file_url": "https://drive.google.com/file/d/1MPezZqimbkGBp2OjLRpgijI-QdYBF6ds/view?usp=drivesdk",
-          "modified_at": "2026-10-30T06:00:00+00:00",
-          "price_date": "2026-10-13"
+          "file": "2026-11-25 - Development 7 - The Tramworks - Price List.pdf",
+          "file_id": "1Q9OHK4j0dkMnYYcUsqLkNCa4yQ06YVW-",
+          "file_url": "https://drive.google.com/file/d/1Q9OHK4j0dkMnYYcUsqLkNCa4yQ06YVW-/view?usp=drivesdk",
+          "modified_at": "2026-12-19T06:06:09.707Z",
+          "price_date": "2026-11-25"
         },
         {
           "file": "Tramworks Houses Price List 07.08.2026.pdf",
@@ -11071,6 +11101,13 @@
           "file_url": "https://drive.google.com/file/d/1-S383CFBZpvVdzhlZwwrpliU96dyRfdh/view?usp=drivesdk",
           "modified_at": "2026-07-20T09:01:17.113Z",
           "price_date": "13.07.2026"
+        },
+        {
+          "file": "2026-10-13 - Development 7 - The Tramworks - Price List.pdf",
+          "file_id": "1MPezZqimbkGBp2OjLRpgijI-QdYBF6ds",
+          "file_url": "https://drive.google.com/file/d/1MPezZqimbkGBp2OjLRpgijI-QdYBF6ds/view?usp=drivesdk",
+          "modified_at": "2026-10-30T06:00:00+00:00",
+          "price_date": "2026-10-13"
         }
       ],
       "notes": []
@@ -13644,18 +13681,11 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1_1mRAxTAOQobhjGwt6J90KY1yosv61kt",
       "latest_files": [
         {
-          "file": "2026-11-08 - Development 6 - Coronation Square - Price List.pdf",
-          "file_id": "1huKLvJqIZ1vZSIjlc8VObCdjeY52pBex",
-          "file_url": "https://drive.google.com/file/d/1huKLvJqIZ1vZSIjlc8VObCdjeY52pBex/view?usp=drivesdk",
-          "modified_at": "2026-11-25T01:49:55.907Z",
-          "price_date": "2026-11-08"
-        },
-        {
-          "file": "2026-08-30 - Development 6 - Coronation Square - Price List.pdf",
-          "file_id": "1QfGpyaJGtJY4DbFtekj54UBQZE8xnmf2",
-          "file_url": "https://drive.google.com/file/d/1QfGpyaJGtJY4DbFtekj54UBQZE8xnmf2/view?usp=drivesdk",
-          "modified_at": "2026-09-12T06:10:40.925Z",
-          "price_date": "26-08-30"
+          "file": "2026-12-13 - Development 6 - Coronation Square - Price List.pdf",
+          "file_id": "1bU-ZWguo2XuUbZ3yqpSX5MtX8-ugGoWo",
+          "file_url": "https://drive.google.com/file/d/1bU-ZWguo2XuUbZ3yqpSX5MtX8-ugGoWo/view?usp=drivesdk",
+          "modified_at": "2026-12-19T06:07:12.192Z",
+          "price_date": "2026-12-13"
         },
         {
           "file": "Coronation Square - CS Block D4 Price List - 16.08.2026.pdf",
@@ -13663,13 +13693,6 @@
           "file_url": "https://drive.google.com/file/d/13lWcQ3PsEBWmWyUqCd0H0hcDP6JautqY/view?usp=drivesdk",
           "modified_at": "2026-08-19T03:52:38.354Z",
           "price_date": "16.08.2026"
-        },
-        {
-          "file": "2026-08-10 - Development 6 - Coronation Square - Price List.pdf",
-          "file_id": "1_fczqkeiE5mI_luJy91DlPlnPBc3FhDm",
-          "file_url": "https://drive.google.com/file/d/1_fczqkeiE5mI_luJy91DlPlnPBc3FhDm/view?usp=drivesdk",
-          "modified_at": "2026-08-11T01:46:45.346Z",
-          "price_date": "26-08-10"
         }
       ],
       "old_files": [
@@ -13693,6 +13716,27 @@
           "file_url": "https://drive.google.com/file/d/16glj0XuhJO-Kwbe7dtP-tUvXSjLsuNDC/view?usp=drivesdk",
           "modified_at": "2026-10-30T06:00:00+00:00",
           "price_date": "2026-10-25"
+        },
+        {
+          "file": "2026-11-08 - Development 6 - Coronation Square - Price List.pdf",
+          "file_id": "1huKLvJqIZ1vZSIjlc8VObCdjeY52pBex",
+          "file_url": "https://drive.google.com/file/d/1huKLvJqIZ1vZSIjlc8VObCdjeY52pBex/view?usp=drivesdk",
+          "modified_at": "2026-11-25T01:49:55.907Z",
+          "price_date": "2026-11-08"
+        },
+        {
+          "file": "2026-08-30 - Development 6 - Coronation Square - Price List.pdf",
+          "file_id": "1QfGpyaJGtJY4DbFtekj54UBQZE8xnmf2",
+          "file_url": "https://drive.google.com/file/d/1QfGpyaJGtJY4DbFtekj54UBQZE8xnmf2/view?usp=drivesdk",
+          "modified_at": "2026-09-12T06:10:40.925Z",
+          "price_date": "26-08-30"
+        },
+        {
+          "file": "2026-08-10 - Development 6 - Coronation Square - Price List.pdf",
+          "file_id": "1_fczqkeiE5mI_luJy91DlPlnPBc3FhDm",
+          "file_url": "https://drive.google.com/file/d/1_fczqkeiE5mI_luJy91DlPlnPBc3FhDm/view?usp=drivesdk",
+          "modified_at": "2026-08-11T01:46:45.346Z",
+          "price_date": "26-08-10"
         }
       ],
       "notes": []
@@ -14242,5 +14286,5 @@
     }
   },
   "errors": [],
-  "published_at": "2026-12-19T14:20:45"
+  "published_at": "2026-12-19T14:27:29"
 }
