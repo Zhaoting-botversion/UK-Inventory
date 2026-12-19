@@ -4,8 +4,6 @@ import shutil
 from pathlib import Path
 from urllib.parse import quote
 import app
-from unit_change_engine import DB_PATH
-from savills_december_2026 import apply_inventory
 
 
 SITE_DIR = Path(__file__).resolve().parent / "site"
@@ -40,7 +38,8 @@ def main() -> None:
         shutil.rmtree(SITE_DIR)
     SITE_DIR.mkdir(parents=True)
 
-    apply_inventory(app.DRIVE_STATE_PATH, DB_PATH)
+    # Verified Savills snapshots are now stored in the published database and
+    # Drive state. Render them directly so builds preserve their download links.
     data = app.build_data()
     write_page("", app.render_dashboard(data))
     write_page("projects", app.render_projects(data, {}))
