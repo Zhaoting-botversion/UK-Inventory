@@ -12957,7 +12957,7 @@
         }
       ],
       "notes": [],
-      "public_notice": "Opal、Myro、Rosa按2026-12-07主价单更新，同楼栋早期日价单已从库存中去重。On Hold保留锁定状态；Unavailable按原件记录，不推断为已售。旧版未再列出的房源待开发商核实；Myro 7.2-09-06仅在旧PDF出现、未曾成功入库，本次未列出，保留待核实提示，不生成无关联房源的变动记录。"
+      "public_notice": "Opal、Myro、Rosa按2026-12-07主价单更新，同楼栋早期日价单已从库存中去重。On Hold保留锁定状态；Unavailable按原件记录，不推断为已售。旧版未再列出的房源待开发商核实；Myro 7.2-09-06仅见于旧版价单，新版未列出，库存待开发商核实。"
     },
     "SW19 - Wimbledon Bridge House (London Square)": {
       "project": "SW19 - Wimbledon Bridge House (London Square)",
