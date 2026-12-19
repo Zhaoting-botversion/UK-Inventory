@@ -14395,8 +14395,184 @@
       "price_folder_id": "1foB7Jgl2loRa551xCb3KssD9wyjujv-P",
       "price_folder_url": "https://drive.google.com/drive/folders/1foB7Jgl2loRa551xCb3KssD9wyjujv-P",
       "path": "W2 - The Dairy"
+    },
+    "Foal Hurst Green": {
+      "project": "Foal Hurst Green",
+      "city": "Kent",
+      "developer": "Berkeley Group",
+      "cooperation_level": "未记录",
+      "cooperation_partner": "未记录",
+      "path": "UK 英国 / Others 其他 / Kent / Foal Hurst Green",
+      "folder_id": "1Tc6sTwWW3cagAqhZVnshdrUtrdwaDkyb",
+      "folder_url": "https://drive.google.com/drive/folders/1Tc6sTwWW3cagAqhZVnshdrUtrdwaDkyb",
+      "price_folder_id": "1fTVVC15JtPfMZUVdmSeoK5cQ1FLK6inc",
+      "price_folder_url": "https://drive.google.com/drive/folders/1fTVVC15JtPfMZUVdmSeoK5cQ1FLK6inc",
+      "old_price_folder_id": "18toJsT89TEmP71u77p7th5W2jBcLY3_4",
+      "old_price_folder_url": "https://drive.google.com/drive/folders/18toJsT89TEmP71u77p7th5W2jBcLY3_4",
+      "latest_files": [
+        {
+          "file": "Foal Hurst Green - Phase 2.1 & 2.2 Meadow Rise 29.08.2026.pdf",
+          "file_id": "15kFkL3FhPpydqHZMcNs-VvsZcmPHB8Ul",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/15kFkL3FhPpydqHZMcNs-VvsZcmPHB8Ul/ca96da31dc81fe5487308d83bda38ae2b3bcd0f3a20c0e0694573a020e007aae.pdf",
+          "drive_file_url": "https://drive.google.com/file/d/15kFkL3FhPpydqHZMcNs-VvsZcmPHB8Ul/view?usp=drivesdk",
+          "modified_at": "2026-08-31T09:01:52.807Z",
+          "price_date": "2026-08-29",
+          "distribution_scope": "STANDARD"
+        }
+      ],
+      "old_files": [
+        {
+          "file": "Foal Hurst Green - Phase 2.1 & 2.2 Meadow Rise 27.07.2026.pdf",
+          "file_id": "1AlaIpc0FzpA2AcoOz7lrw2bXLxQ8FPJC",
+          "file_url": "https://drive.google.com/file/d/1AlaIpc0FzpA2AcoOz7lrw2bXLxQ8FPJC/view?usp=drivesdk",
+          "modified_at": "2026-08-05T02:45:08.200Z",
+          "price_date": "27.07.2026"
+        }
+      ],
+      "notes": [],
+      "public_notice": "价单日期2026-08-29采用原文件名，正文未印本次发布日期。价格和库存待核实，仅作历史参考，不计入当前确认可售。旧版326、372号未再列出，移出当前库存、待开发商核实，不推断已售。"
+    },
+    "Hareshill": {
+      "project": "Hareshill",
+      "city": "Hampshire",
+      "developer": "Berkeley Group",
+      "cooperation_level": "未记录",
+      "cooperation_partner": "未记录",
+      "path": "UK 英国 / Others 其他 / Hampshire / Hareshill",
+      "folder_id": "1qLay7uK13pyCsIVOzcLQ37MCYZUhbWdn",
+      "folder_url": "https://drive.google.com/drive/folders/1qLay7uK13pyCsIVOzcLQ37MCYZUhbWdn",
+      "price_folder_id": "1PHZ8poPrGI6G_OwizR8QeoWwAysoaHQg",
+      "price_folder_url": "https://drive.google.com/drive/folders/1PHZ8poPrGI6G_OwizR8QeoWwAysoaHQg",
+      "old_price_folder_id": "1oXRqbGrpe-padlL9BRYTik6GG7Xsg01L",
+      "old_price_folder_url": "https://drive.google.com/drive/folders/1oXRqbGrpe-padlL9BRYTik6GG7Xsg01L",
+      "latest_files": [
+        {
+          "file": "Hareshill - Phase 3.3 Grove Collection 24.08.26.pdf",
+          "file_id": "1zHGdEfwGl1mp8DR4nYHwXgC2uuyw2z9m",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1zHGdEfwGl1mp8DR4nYHwXgC2uuyw2z9m/e9d5a757c0cbf8302fd346ef14ca7a66c4043edb559b9140b90c066ab9364446.pdf",
+          "drive_file_url": "https://drive.google.com/file/d/1zHGdEfwGl1mp8DR4nYHwXgC2uuyw2z9m/view?usp=drivesdk",
+          "modified_at": "2026-08-31T09:02:08.007Z",
+          "price_date": "2026-08-24",
+          "distribution_scope": "STANDARD"
+        },
+        {
+          "file": "Hareshill - Phase 3.2 Bloom Collection 24.08.26.pdf",
+          "file_id": "1vE2jvv4qpHCBO4QSlS8T0sjhv1I7E3Vy",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1vE2jvv4qpHCBO4QSlS8T0sjhv1I7E3Vy/166bd87cfdd6d282b39e23d1ca7a2b74897a6f57f2170b9cb966bd4e3c55f80a.pdf",
+          "drive_file_url": "https://drive.google.com/file/d/1vE2jvv4qpHCBO4QSlS8T0sjhv1I7E3Vy/view?usp=drivesdk",
+          "modified_at": "2026-08-31T09:02:01.809Z",
+          "price_date": "2026-08-24",
+          "distribution_scope": "STANDARD"
+        }
+      ],
+      "old_files": [
+        {
+          "file": "Hareshill - Phase 3.3 Grove Collection 26.07.26.pdf",
+          "file_id": "1X-bXSByBAYLP9drmTqPF_rsLlTxuCSMq",
+          "file_url": "https://drive.google.com/file/d/1X-bXSByBAYLP9drmTqPF_rsLlTxuCSMq/view?usp=drivesdk",
+          "modified_at": "2026-08-05T02:46:14.277Z",
+          "price_date": "26.07.26"
+        },
+        {
+          "file": "Hareshill - Phase 3.2 Bloom Collection 26.07.26.pdf",
+          "file_id": "1bJDTFakhzdyue2Es5yI_susXwH8NbCOJ",
+          "file_url": "https://drive.google.com/file/d/1bJDTFakhzdyue2Es5yI_susXwH8NbCOJ/view?usp=drivesdk",
+          "modified_at": "2026-08-05T02:46:05.246Z",
+          "price_date": "26.07.26"
+        }
+      ],
+      "notes": [],
+      "public_notice": "Grove及Bloom价单原日期为2026-08-24，正文有效期至2026-09-02，均已过期。价格和库存待核实，仅作历史参考，不计入当前确认可售；沿用的Woodland旧记录也待核实。"
+    },
+    "Leighwood Fields": {
+      "project": "Leighwood Fields",
+      "city": "Surrey",
+      "developer": "Berkeley Group",
+      "cooperation_level": "未记录",
+      "cooperation_partner": "未记录",
+      "path": "UK 英国 / Others 其他 / Surrey / Leighwood Fields",
+      "folder_id": "1ufHDuyghoqVBs3MeO71qakGuCIR1MdcZ",
+      "folder_url": "https://drive.google.com/drive/folders/1ufHDuyghoqVBs3MeO71qakGuCIR1MdcZ",
+      "price_folder_id": "1ad90pWki-ngVR6shQhp7J3S7XqxRsAiL",
+      "price_folder_url": "https://drive.google.com/drive/folders/1ad90pWki-ngVR6shQhp7J3S7XqxRsAiL",
+      "old_price_folder_id": "1AvV0Gc9pDwEo4OriZchFUEI9yv4NLQas",
+      "old_price_folder_url": "https://drive.google.com/drive/folders/1AvV0Gc9pDwEo4OriZchFUEI9yv4NLQas",
+      "latest_files": [
+        {
+          "file": "Leighwood Fields - Phase 3.2 The Orchards 29.08.26.pdf",
+          "file_id": "156yQ1CsLwdKADuQCP3fnNbBUjDPNgy2z",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/156yQ1CsLwdKADuQCP3fnNbBUjDPNgy2z/c32c95951f87ac4006fe081a417faf01f2b159d14f4a1b4db32040128b0cca9e.pdf",
+          "drive_file_url": "https://drive.google.com/file/d/156yQ1CsLwdKADuQCP3fnNbBUjDPNgy2z/view?usp=drivesdk",
+          "modified_at": "2026-08-31T09:03:56.881Z",
+          "price_date": "2026-08-29",
+          "distribution_scope": "STANDARD"
+        },
+        {
+          "file": "Leighwood Fields - Phase 3.2 Luxury Apartment - Leighwood Manor__ 29.08.26.pdf",
+          "file_id": "1zltL3IakTMm_9MhK5ctZ3f9zSSQ7Vuy6",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1zltL3IakTMm_9MhK5ctZ3f9zSSQ7Vuy6/835838477d39cf0f7bd03476d78146b83c191e937a001b566a08177e72c21e40.pdf",
+          "drive_file_url": "https://drive.google.com/file/d/1zltL3IakTMm_9MhK5ctZ3f9zSSQ7Vuy6/view?usp=drivesdk",
+          "modified_at": "2026-08-31T09:03:51.947Z",
+          "price_date": "2026-08-29",
+          "distribution_scope": "STANDARD"
+        }
+      ],
+      "old_files": [
+        {
+          "file": "Leighwood Fields - Phase 3.2 The Orchards 31.07.26.pdf",
+          "file_id": "10Z07a3mfW1xh_yW5J0tqwfD6EoKMhf0i",
+          "file_url": "https://drive.google.com/file/d/10Z07a3mfW1xh_yW5J0tqwfD6EoKMhf0i/view?usp=drivesdk",
+          "modified_at": "2026-08-05T02:49:02.730Z",
+          "price_date": "31.07.26"
+        },
+        {
+          "file": "Leighwood Fields - Phase 3.2 Luxury Apartment - Leighwood Manor__ 31.07.26.pdf",
+          "file_id": "1sQ1rQtF_gz7hO92OsSuOgJTqhkrnJZoi",
+          "file_url": "https://drive.google.com/file/d/1sQ1rQtF_gz7hO92OsSuOgJTqhkrnJZoi/view?usp=drivesdk",
+          "modified_at": "2026-08-05T02:48:57.220Z",
+          "price_date": "31.07.26"
+        }
+      ],
+      "notes": [],
+      "public_notice": "两份价单原日期为2026-08-29，正文有效期至2026-09-05，均已过期。价格和库存待核实，仅作历史参考，不计入当前确认可售。Leighwood Manor 285号原件面积“9636sft / 89.52sqm”存在矛盾，面积待核实。"
+    },
+    "Oakhill": {
+      "project": "Oakhill",
+      "city": "Kent",
+      "developer": "Berkeley Group",
+      "cooperation_level": "未记录",
+      "cooperation_partner": "未记录",
+      "path": "UK 英国 / Others 其他 / Kent / Oakhill",
+      "folder_id": "1h2rZgzPRjuy_ROf28bkqmPQWwjNZBzLg",
+      "folder_url": "https://drive.google.com/drive/folders/1h2rZgzPRjuy_ROf28bkqmPQWwjNZBzLg",
+      "price_folder_id": "1dK15BBDZvRSpela64JzdYs7-x8ApOGWh",
+      "price_folder_url": "https://drive.google.com/drive/folders/1dK15BBDZvRSpela64JzdYs7-x8ApOGWh",
+      "old_price_folder_id": "1BvaZ7p-s_HTnFwV4PHrtCjFFF8tZK9ex",
+      "old_price_folder_url": "https://drive.google.com/drive/folders/1BvaZ7p-s_HTnFwV4PHrtCjFFF8tZK9ex",
+      "latest_files": [
+        {
+          "file": "Oakhill - Apartments 29.08.2026.pdf",
+          "file_id": "1pDl32D3gU_-MB_3Nek1zpVYOAjt7Mox1",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1pDl32D3gU_-MB_3Nek1zpVYOAjt7Mox1/dba7f9274aff2a0a2d54328598c14a2cba3478bfd7b5235b1fdd4ae8ae3e1aee.pdf",
+          "drive_file_url": "https://drive.google.com/file/d/1pDl32D3gU_-MB_3Nek1zpVYOAjt7Mox1/view?usp=drivesdk",
+          "modified_at": "2026-08-31T09:04:43.134Z",
+          "price_date": "2026-08-29",
+          "distribution_scope": "STANDARD"
+        }
+      ],
+      "old_files": [
+        {
+          "file": "Oakhill - Apartments 01.08.2026.pdf",
+          "file_id": "10bdb56VV0PYOJAaCB2lWd4AMe7ZEYiD0",
+          "file_url": "https://drive.google.com/file/d/10bdb56VV0PYOJAaCB2lWd4AMe7ZEYiD0/view?usp=drivesdk",
+          "modified_at": "2026-08-05T02:50:31.653Z",
+          "price_date": "01.08.2026"
+        }
+      ],
+      "notes": [],
+      "public_notice": "价单原日期为2026-08-29，价格和库存待核实，仅作历史参考。原件可售／预订状态不代表当前确认库存。100、108、127号未再列出，移出当前库存、待开发商核实；既有独栋记录也保留待核实。"
     }
   },
   "errors": [],
-  "published_at": "2026-12-19T15:45:19"
+  "published_at": "2026-12-19T16:01:27"
 }

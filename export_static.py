@@ -38,6 +38,12 @@ def main() -> None:
         shutil.rmtree(SITE_DIR)
     SITE_DIR.mkdir(parents=True)
 
+    # Only explicitly published price-list originals are stored here. Keep
+    # team-only Drive files private while serving approved public downloads.
+    price_assets = Path(__file__).resolve().parent / "public_pricelists"
+    if price_assets.exists():
+        shutil.copytree(price_assets, SITE_DIR / "pricelists")
+
     # Verified Savills snapshots are now stored in the published database and
     # Drive state. Render them directly so builds preserve their download links.
     data = app.build_data()
