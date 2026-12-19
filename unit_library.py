@@ -291,6 +291,8 @@ def availability_bucket(status_value: object = "", unit_value: object = "", pric
     status = normalize_status(" ".join(str(value or "") for value in (status_value, unit_value, price_value)))
     if "unreleased" in status or "not released" in status:
         return "other"
+    if any(token in status for token in ("待核实", "待确认", "unverified")):
+        return "other"
     if any(token in status for token in UNAVAILABLE_TOKENS):
         return "sold"
     if any(token in status for token in RESERVED_TOKENS):

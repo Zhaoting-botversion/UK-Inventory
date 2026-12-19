@@ -5861,6 +5861,34 @@
       ],
       "notes": []
     },
+    "W2 - 18 Porchester Garden-Completed": {
+      "project": "W2 - 18 Porchester Garden-Completed",
+      "city": "Inner London",
+      "developer": "Taylor Wimpey Central London",
+      "cooperation_level": "开发商合作",
+      "cooperation_partner": "CIT",
+      "path": "UK 英国 / Inner London 内伦敦 / Super Prime London 顶豪 / W2 - 18 Porchester Garden-Completed",
+      "folder_id": "1CkH0FgWf2AQ6j2_ZmQk51gbk8UJgG5BU",
+      "folder_url": "https://drive.google.com/drive/folders/1CkH0FgWf2AQ6j2_ZmQk51gbk8UJgG5BU",
+      "price_folder_id": "11AIz7z2-r5_o_XVji0j5i6xAmGyRgunm",
+      "price_folder_url": "https://drive.google.com/drive/folders/11AIz7z2-r5_o_XVji0j5i6xAmGyRgunm",
+      "old_price_folder_id": "",
+      "old_price_folder_url": "",
+      "latest_files": [
+        {
+          "file": "18 Porchester Gardens - Price List .pdf",
+          "file_id": "1ASZ3lG0X9aiU1yY-d0yh9IEnZydeiuHI",
+          "file_url": "https://drive.google.com/file/d/1ASZ3lG0X9aiU1yY-d0yh9IEnZydeiuHI/view?usp=drivesdk",
+          "modified_at": "2026-12-19T06:34:52.912Z",
+          "price_date": "未注明日期"
+        }
+      ],
+      "old_files": [],
+      "notes": [
+        "Missing old pricelist folder"
+      ],
+      "public_notice": "补录历史参考价单：原件未注明价单日期；PDF创建时间为2026-10-20，仅作文件来源线索，不视为价格生效日期。原件列11套，历史状态为10套Available、1套Reserved；当前价格及库存均待开发商核实，不计入已确认可售数量。"
+    },
     "W2 - Paddington Gardens": {
       "project": "W2 - Paddington Gardens",
       "city": "Inner London",
@@ -9254,11 +9282,20 @@
       "price_folder_url": "https://drive.google.com/drive/folders/1dCoX9firAiRTh_fG8Af_D4ySgYMebx8R",
       "old_price_folder_id": "",
       "old_price_folder_url": "",
-      "latest_files": [],
+      "latest_files": [
+        {
+          "file": "Bromley Street price list Jan 2026.png",
+          "file_id": "17DBmL8HL1MgQTI-bhhb04VZen06uDdjd",
+          "file_url": "https://drive.google.com/file/d/17DBmL8HL1MgQTI-bhhb04VZen06uDdjd/view?usp=drivesdk",
+          "modified_at": "2026-12-19T06:35:09.837Z",
+          "price_date": "2026-01"
+        }
+      ],
       "old_files": [],
       "notes": [
         "Missing old pricelist folder"
-      ]
+      ],
+      "public_notice": "补录旧价单：文件名标Jan 2026，图片正文未注明日期，按文件名记录为2026年1月。Bromley Street / Podium A、B 原件共11套，历史状态为9套Available、2套ON HOLD；当前价格及库存均待开发商核实，不计入已确认可售数量。"
     },
     "BN1 - Edward Street Quarter, Brighton": {
       "project": "BN1 - Edward Street Quarter, Brighton",
@@ -13756,7 +13793,15 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1Sys7qukD4Uf982tYqvG1f7_LJqs8bCpT",
       "brochure_folder_id": "1BAHwGgWKloFCRPjjylS_MRkoJAE_JTcg",
       "brochure_folder_url": "https://drive.google.com/drive/folders/1BAHwGgWKloFCRPjjylS_MRkoJAE_JTcg",
-      "latest_files": [],
+      "latest_files": [
+        {
+          "file": "One Vincent Square - Price List Nov 2026_.pdf",
+          "file_id": "1PpvvWut6H7o9pHEfCQ9JYr4ALGs0VTnX",
+          "file_url": "https://drive.google.com/file/d/1PpvvWut6H7o9pHEfCQ9JYr4ALGs0VTnX/view?usp=drivesdk",
+          "modified_at": "2026-12-19T06:35:00.765Z",
+          "price_date": "2026-11"
+        }
+      ],
       "old_files": [],
       "notes": [
         "Savills 2026-11-06：新增项目楼书；当前未提供独立价单。",
@@ -13771,7 +13816,7 @@
           "modified_at": "2026-11-06T10:45:23.673Z"
         }
       ],
-      "public_notice": "Savills 2026-12-04：更新路线图及全楼层户型册。本次没有新价单。 新增资料：One-Vincent-Square-Directions.pdf、OVS Floorplan Brochure - All Floors.pdf。"
+      "public_notice": "补录历史参考价单：文件名标Nov 2026，正文仅印PRICE LIST 2026，未注明具体日月。原件列26套报价，未明确逐套销售状态；当前价格及库存均待开发商核实，不计入已确认可售数量。原件预计竣工Q2 2027，仅供参考。"
     },
     "B1 - Edition Birmingham": {
       "project": "B1 - Edition Birmingham",
@@ -14286,5 +14331,5 @@
     }
   },
   "errors": [],
-  "published_at": "2026-12-19T14:27:29"
+  "published_at": "2026-12-19T14:37:56"
 }
