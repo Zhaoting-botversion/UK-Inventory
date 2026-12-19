@@ -1960,18 +1960,18 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/11TaT_CEC-tlPD6q-kmzv0dJvuyYLWWWT",
       "latest_files": [
         {
-          "file": "The Millhouse Daily Price List 25.10.2026.pdf",
-          "file_id": "1nECDVpybKf3KBCpelPY2KYUOMYrog5Sy",
-          "file_url": "https://drive.google.com/file/d/1nECDVpybKf3KBCpelPY2KYUOMYrog5Sy/view?usp=drivesdk",
-          "modified_at": "2026-10-29T08:39:32.305Z",
-          "price_date": "25.10.2026"
+          "file": "Heron Wharf - Daily Price List 08.12.2026.pdf",
+          "file_id": "1ts7MUq9hUJkanFvb2Slji03FP3IQPzjW",
+          "file_url": "https://drive.google.com/file/d/1ts7MUq9hUJkanFvb2Slji03FP3IQPzjW/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:06:56.988Z",
+          "price_date": "2026-12-08"
         },
         {
-          "file": "Heron Wharf - Daily Price List 25.10.2026.pdf",
-          "file_id": "1R7SVjbH2meHIxsZGR7Er1ioTMlllgJon",
-          "file_url": "https://drive.google.com/file/d/1R7SVjbH2meHIxsZGR7Er1ioTMlllgJon/view?usp=drivesdk",
-          "modified_at": "2026-10-29T08:39:24.023Z",
-          "price_date": "25.10.2026"
+          "file": "The Millhouse Daily Price List 08.12.2026.pdf",
+          "file_id": "1ESD3AZSGauL8HLJxll1mxitUcxUnkDTZ",
+          "file_url": "https://drive.google.com/file/d/1ESD3AZSGauL8HLJxll1mxitUcxUnkDTZ/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:06:59.755Z",
+          "price_date": "2026-12-08"
         },
         {
           "file": "The Millhouse - Master Price List 18.08.2026.pdf",
@@ -2037,9 +2037,24 @@
           "file_url": "https://drive.google.com/file/d/1Ndn34p9hyorHUmuU18MIIFN9HTCHQzlG/view?usp=drivesdk",
           "modified_at": "2026-06-08T09:24:33.000Z",
           "price_date": "08.06.2026"
+        },
+        {
+          "file": "The Millhouse Daily Price List 25.10.2026.pdf",
+          "file_id": "1nECDVpybKf3KBCpelPY2KYUOMYrog5Sy",
+          "file_url": "https://drive.google.com/file/d/1nECDVpybKf3KBCpelPY2KYUOMYrog5Sy/view?usp=drivesdk",
+          "modified_at": "2026-10-29T08:39:32.305Z",
+          "price_date": "25.10.2026"
+        },
+        {
+          "file": "Heron Wharf - Daily Price List 25.10.2026.pdf",
+          "file_id": "1R7SVjbH2meHIxsZGR7Er1ioTMlllgJon",
+          "file_url": "https://drive.google.com/file/d/1R7SVjbH2meHIxsZGR7Er1ioTMlllgJon/view?usp=drivesdk",
+          "modified_at": "2026-10-29T08:39:24.023Z",
+          "price_date": "25.10.2026"
         }
       ],
-      "notes": []
+      "notes": [],
+      "public_notice": "当前库存按2026-12-08两份日价单更新，同楼栋主价单与日价单房号已去重。较旧主价单仅作历史参考；旧版未再列出的房源移出当前库存、待开发商核实，不推断已售。A1.13.01原件楼层写为12，保留原文并待核实。"
     },
     "E3 - Hertford Mill": {
       "project": "E3 - Hertford Mill",
@@ -5270,13 +5285,6 @@
           "file_url": "https://drive.google.com/file/d/1JZoQM9zz3uO_89vG6Gq9KXAtQvPJ1nvr/view?usp=drivesdk",
           "modified_at": "2026-12-19T06:01:41.316Z",
           "price_date": "2026-11-27"
-        },
-        {
-          "file": "2026-10-19- Development 1 - Postmark - Price List.pdf",
-          "file_id": "15gcTAMLs_2kj1BZOwuUBUZYum0Xh6vpU",
-          "file_url": "https://drive.google.com/file/d/15gcTAMLs_2kj1BZOwuUBUZYum0Xh6vpU/view?usp=drivesdk",
-          "modified_at": "2026-10-30T02:33:03+00:00",
-          "price_date": "2026-10-19"
         }
       ],
       "old_files": [
@@ -5349,6 +5357,13 @@
           "file_url": "https://drive.google.com/file/d/1xvNjTNbKQCMdjmKALk_W1CUDNB9owIyf/view?usp=drivesdk",
           "modified_at": "2026-08-11T01:49:22.623Z",
           "price_date": "26-08-08"
+        },
+        {
+          "file": "2026-10-19- Development 1 - Postmark - Price List.pdf",
+          "file_id": "15gcTAMLs_2kj1BZOwuUBUZYum0Xh6vpU",
+          "file_url": "https://drive.google.com/file/d/15gcTAMLs_2kj1BZOwuUBUZYum0Xh6vpU/view?usp=drivesdk",
+          "modified_at": "2026-10-30T02:33:03+00:00",
+          "price_date": "2026-10-19"
         }
       ],
       "notes": []
@@ -6980,13 +6995,6 @@
           "file_url": "https://drive.google.com/file/d/1MA_wfSnuoplEbWzOgcvSu9-jZxCYZ7YI/view?usp=drivesdk",
           "modified_at": "2026-10-30T06:00:00+00:00",
           "price_date": "2026-10-19"
-        },
-        {
-          "file": "KGG Price list - 12.8.26.pdf",
-          "file_id": "12FaB659dkUtq94lwuIcCuZ9Fw1NESL2b",
-          "file_url": "https://drive.google.com/file/d/12FaB659dkUtq94lwuIcCuZ9Fw1NESL2b/view?usp=drivesdk",
-          "modified_at": "2026-08-19T03:53:09.391Z",
-          "price_date": "12.8.26"
         }
       ],
       "old_files": [
@@ -7010,6 +7018,13 @@
           "file_url": "https://drive.google.com/file/d/1lz9xOl2bAqlsCiPB3e6W3_ZWGQKoXkHt/view?usp=drivesdk",
           "modified_at": "2026-06-23T10:53:10.689Z",
           "price_date": ""
+        },
+        {
+          "file": "KGG Price list - 12.8.26.pdf",
+          "file_id": "12FaB659dkUtq94lwuIcCuZ9Fw1NESL2b",
+          "file_url": "https://drive.google.com/file/d/12FaB659dkUtq94lwuIcCuZ9Fw1NESL2b/view?usp=drivesdk",
+          "modified_at": "2026-08-19T03:53:09.391Z",
+          "price_date": "12.8.26"
         }
       ],
       "notes": []
@@ -7359,13 +7374,6 @@
           "file_url": "https://drive.google.com/file/d/185j3PfxxJOqXUgA34faEQ2nl32WhI6Nd/view?usp=drivesdk",
           "modified_at": "2026-11-10T09:23:32.649Z",
           "price_date": "2026-11-09"
-        },
-        {
-          "file": "Tower East  Pricelist 10th August 2026.pdf",
-          "file_id": "1V3_I4735-bNR8REBdshZjnlr7Muq23_O",
-          "file_url": "https://drive.google.com/file/d/1V3_I4735-bNR8REBdshZjnlr7Muq23_O/view?usp=drivesdk",
-          "modified_at": "2026-08-11T02:26:09.971Z",
-          "price_date": "August 2026"
         }
       ],
       "old_files": [
@@ -7535,6 +7543,13 @@
           "file_id": "1d97J9iZlkUBwqm2XhT6xQOyDPBCuk0VX",
           "file_url": "https://drive.google.com/file/d/1d97J9iZlkUBwqm2XhT6xQOyDPBCuk0VX/view?usp=drivesdk",
           "modified_at": "2026-08-11T02:18:57.082Z",
+          "price_date": "August 2026"
+        },
+        {
+          "file": "Tower East  Pricelist 10th August 2026.pdf",
+          "file_id": "1V3_I4735-bNR8REBdshZjnlr7Muq23_O",
+          "file_url": "https://drive.google.com/file/d/1V3_I4735-bNR8REBdshZjnlr7Muq23_O/view?usp=drivesdk",
+          "modified_at": "2026-08-11T02:26:09.971Z",
           "price_date": "August 2026"
         }
       ],
@@ -8689,6 +8704,29 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/124G8y_-cvbO5w8awqN9yoqCu_Mg-54G6",
       "latest_files": [
         {
+          "file": "100 Kensington_The Oria Price List Oct 2026.pdf",
+          "file_id": "1TI2TAGzq_pMOMWfNyc_SQzlYNHHkoj0k",
+          "file_url": "https://drive.google.com/file/d/1TI2TAGzq_pMOMWfNyc_SQzlYNHHkoj0k/view?usp=drivesdk",
+          "modified_at": "2026-10-30T02:33:03+00:00",
+          "price_date": "2026-10"
+        },
+        {
+          "file": "100 Kensington_The Ellery Price List Oct 2026.pdf",
+          "file_id": "1p2o7mCNuRxEQHVkUIRW-KSUkIigOcD5R",
+          "file_url": "https://drive.google.com/file/d/1p2o7mCNuRxEQHVkUIRW-KSUkIigOcD5R/view?usp=drivesdk",
+          "modified_at": "2026-10-30T02:33:03+00:00",
+          "price_date": "2026-10"
+        }
+      ],
+      "old_files": [
+        {
+          "file": "100 Kensington- The Oria Price list  May 2026.pdf",
+          "file_id": "17dOZNW3Wre-y5kO1igSuQf_eF4xLf_DW",
+          "file_url": "https://drive.google.com/file/d/17dOZNW3Wre-y5kO1igSuQf_eF4xLf_DW/view?usp=drivesdk",
+          "modified_at": "2026-06-05T09:23:57.555Z",
+          "price_date": "May 2026"
+        },
+        {
           "file": "100 Kensington- The Oria - Price List August.pdf",
           "file_id": "1UnfwkTL4M4E6-_a40ZIrrpQV8CSg67jj",
           "file_url": "https://drive.google.com/file/d/1UnfwkTL4M4E6-_a40ZIrrpQV8CSg67jj/view?usp=drivesdk",
@@ -8715,29 +8753,6 @@
           "file_url": "https://drive.google.com/file/d/1kB7y8XzslVfQi_SyFcbLUVuyHN2fGcJx/view?usp=drivesdk",
           "modified_at": "2026-06-05T08:36:50.938Z",
           "price_date": ""
-        },
-        {
-          "file": "100 Kensington_The Oria Price List Oct 2026.pdf",
-          "file_id": "1TI2TAGzq_pMOMWfNyc_SQzlYNHHkoj0k",
-          "file_url": "https://drive.google.com/file/d/1TI2TAGzq_pMOMWfNyc_SQzlYNHHkoj0k/view?usp=drivesdk",
-          "modified_at": "2026-10-30T02:33:03+00:00",
-          "price_date": "2026-10"
-        },
-        {
-          "file": "100 Kensington_The Ellery Price List Oct 2026.pdf",
-          "file_id": "1p2o7mCNuRxEQHVkUIRW-KSUkIigOcD5R",
-          "file_url": "https://drive.google.com/file/d/1p2o7mCNuRxEQHVkUIRW-KSUkIigOcD5R/view?usp=drivesdk",
-          "modified_at": "2026-10-30T02:33:03+00:00",
-          "price_date": "2026-10"
-        }
-      ],
-      "old_files": [
-        {
-          "file": "100 Kensington- The Oria Price list  May 2026.pdf",
-          "file_id": "17dOZNW3Wre-y5kO1igSuQf_eF4xLf_DW",
-          "file_url": "https://drive.google.com/file/d/17dOZNW3Wre-y5kO1igSuQf_eF4xLf_DW/view?usp=drivesdk",
-          "modified_at": "2026-06-05T09:23:57.555Z",
-          "price_date": "May 2026"
         }
       ],
       "notes": []
@@ -9473,13 +9488,6 @@
           "file_url": "https://drive.google.com/file/d/1BF9RuezVfLVucnamG8mztwW5HoEJYWMD/view?usp=drivesdk",
           "modified_at": "2026-12-19T06:07:04.673Z",
           "price_date": "2026-12-09"
-        },
-        {
-          "file": "Heatherwood Royal - Week 30.pdf",
-          "file_id": "1zQqeT8uT8lBz3f8JurTjmsklv8GEz-JV",
-          "file_url": "https://drive.google.com/file/d/1zQqeT8uT8lBz3f8JurTjmsklv8GEz-JV/view?usp=drivesdk",
-          "modified_at": "2026-08-19T03:52:50.837Z",
-          "price_date": ""
         }
       ],
       "old_files": [
@@ -9517,6 +9525,13 @@
           "file_url": "https://drive.google.com/file/d/1IcEn6kn27LHRM4_2vWuH7AlbsDVvnSAF/view?usp=drivesdk",
           "modified_at": "2026-11-25T01:50:12.600Z",
           "price_date": "2026-11-04"
+        },
+        {
+          "file": "Heatherwood Royal - Week 30.pdf",
+          "file_id": "1zQqeT8uT8lBz3f8JurTjmsklv8GEz-JV",
+          "file_url": "https://drive.google.com/file/d/1zQqeT8uT8lBz3f8JurTjmsklv8GEz-JV/view?usp=drivesdk",
+          "modified_at": "2026-08-19T03:52:50.837Z",
+          "price_date": ""
         }
       ],
       "notes": [],
@@ -9542,13 +9557,6 @@
           "file_url": "https://drive.google.com/file/d/1moNs6Sjq3LNaQeewDUSxRcGn8pEDgxFa/view?usp=drivesdk",
           "modified_at": "2026-12-19T06:07:20.202Z",
           "price_date": "2026-11-24"
-        },
-        {
-          "file": "Harvest Hill - Week 33.pdf",
-          "file_id": "1ygl0NW6APDaKrmbwIlnNhiCLr_WygcKF",
-          "file_url": "https://drive.google.com/file/d/1ygl0NW6APDaKrmbwIlnNhiCLr_WygcKF/view?usp=drivesdk",
-          "modified_at": "2026-08-19T03:52:43.571Z",
-          "price_date": ""
         }
       ],
       "old_files": [
@@ -9593,6 +9601,13 @@
           "file_url": "https://drive.google.com/file/d/1GmUunSD8gEMqBNURnJJ104E6o6_0m-5P/view?usp=drivesdk",
           "modified_at": "2026-11-25T01:50:04.591Z",
           "price_date": "2026-10-26"
+        },
+        {
+          "file": "Harvest Hill - Week 33.pdf",
+          "file_id": "1ygl0NW6APDaKrmbwIlnNhiCLr_WygcKF",
+          "file_url": "https://drive.google.com/file/d/1ygl0NW6APDaKrmbwIlnNhiCLr_WygcKF/view?usp=drivesdk",
+          "modified_at": "2026-08-19T03:52:43.571Z",
+          "price_date": ""
         }
       ],
       "notes": []
@@ -11130,13 +11145,6 @@
           "file_url": "https://drive.google.com/file/d/1Q9OHK4j0dkMnYYcUsqLkNCa4yQ06YVW-/view?usp=drivesdk",
           "modified_at": "2026-12-19T06:06:09.707Z",
           "price_date": "2026-11-25"
-        },
-        {
-          "file": "Tramworks Houses Price List 07.08.2026.pdf",
-          "file_id": "1OjZNUmZ3fV7E8zEUItaBOPrzU8judP-T",
-          "file_url": "https://drive.google.com/file/d/1OjZNUmZ3fV7E8zEUItaBOPrzU8judP-T/view?usp=drivesdk",
-          "modified_at": "2026-08-19T03:53:28.022Z",
-          "price_date": "07.08.2026"
         }
       ],
       "old_files": [
@@ -12164,24 +12172,24 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/17TJ0VwW1PbK_KDEZtkIh8u8d1NBKzKVj",
       "latest_files": [
         {
-          "file": "Trent Park - Combined Pricelist 23.10.2026.pdf",
-          "file_id": "1BgW8PJc5veTpqj4ypNd4K4SAnMxwCg8L",
-          "file_url": "https://drive.google.com/file/d/1BgW8PJc5veTpqj4ypNd4K4SAnMxwCg8L/view?usp=drivesdk",
-          "modified_at": "2026-10-29T08:45:09.451Z",
-          "price_date": "23.10.2026"
+          "file": "Trent Park - Combined Pricelist 03.12.2026.pdf",
+          "file_id": "1RsOfW5BUfEuT964LWLfF4m7uJOd3EeoU",
+          "file_url": "https://drive.google.com/file/d/1RsOfW5BUfEuT964LWLfF4m7uJOd3EeoU/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:46:11.368Z",
+          "price_date": "2026-12-03"
+        },
+        {
+          "file": "Mansion House Price List 03.12.2026.pdf",
+          "file_id": "1_NkE6C8k5mumfEKdvLj9iiAt_GzZzs_V",
+          "file_url": "https://drive.google.com/file/d/1_NkE6C8k5mumfEKdvLj9iiAt_GzZzs_V/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:46:18.539Z",
+          "price_date": "2026-12-03"
         },
         {
           "file": "Royal Mews Price List 23.10.2026.pdf",
           "file_id": "1SlugYfujj4yvwmW6xtYzxU_8s1R0FFmu",
           "file_url": "https://drive.google.com/file/d/1SlugYfujj4yvwmW6xtYzxU_8s1R0FFmu/view?usp=drivesdk",
           "modified_at": "2026-10-29T08:45:04.014Z",
-          "price_date": "23.10.2026"
-        },
-        {
-          "file": "Mansion House Price List 23.10.2026.pdf",
-          "file_id": "1jHuUzNwGlg0MjaejnFKyUtrdZIbZoCBx",
-          "file_url": "https://drive.google.com/file/d/1jHuUzNwGlg0MjaejnFKyUtrdZIbZoCBx/view?usp=drivesdk",
-          "modified_at": "2026-10-29T08:44:58.432Z",
           "price_date": "23.10.2026"
         }
       ],
@@ -12206,9 +12214,24 @@
           "file_url": "https://drive.google.com/file/d/1okPu_8yXIvGRBLYexh5u2LCDXzYFSjMc/view?usp=drivesdk",
           "modified_at": "2026-06-08T09:24:28.000Z",
           "price_date": "06.06.2026"
+        },
+        {
+          "file": "Mansion House Price List 23.10.2026.pdf",
+          "file_id": "1jHuUzNwGlg0MjaejnFKyUtrdZIbZoCBx",
+          "file_url": "https://drive.google.com/file/d/1jHuUzNwGlg0MjaejnFKyUtrdZIbZoCBx/view?usp=drivesdk",
+          "modified_at": "2026-10-29T08:44:58.432Z",
+          "price_date": "23.10.2026"
+        },
+        {
+          "file": "Trent Park - Combined Pricelist 23.10.2026.pdf",
+          "file_id": "1BgW8PJc5veTpqj4ypNd4K4SAnMxwCg8L",
+          "file_url": "https://drive.google.com/file/d/1BgW8PJc5veTpqj4ypNd4K4SAnMxwCg8L/view?usp=drivesdk",
+          "modified_at": "2026-10-29T08:45:09.451Z",
+          "price_date": "23.10.2026"
         }
       ],
-      "notes": []
+      "notes": [],
+      "public_notice": "Mansion House及Combined价单日期2026-12-03采用文件名，正文未印本次发布日期。Combined已按原件补齐14条记录；旧版未再列出的房源移出当前库存、待核实，不推断已售。"
     },
     "N10 - Alexandra Gate": {
       "project": "N10 - Alexandra Gate",
@@ -12546,25 +12569,25 @@
       "old_price_folder_url": "https://drive.google.com/drive/folders/1mM27f0KjVlGM6ZXWgbYi5MQWP63r1MF3",
       "latest_files": [
         {
-          "file": "Rosa House at Lombard Square - Master Price List 29.10.2026.pdf",
-          "file_id": "1P4DS1-TN5j15dlH0b2Rh7nadFJdtFbe4",
-          "file_url": "https://drive.google.com/file/d/1P4DS1-TN5j15dlH0b2Rh7nadFJdtFbe4/view?usp=drivesdk",
-          "modified_at": "2026-10-29T08:41:43.928Z",
-          "price_date": "29.10.2026"
+          "file": "Rosa House at Lombard Square - Master Price List 07.12.2026.pdf",
+          "file_id": "1w-Tbt9CYXZ-k7AY934SuAnp2ZoG8_ikc",
+          "file_url": "https://drive.google.com/file/d/1w-Tbt9CYXZ-k7AY934SuAnp2ZoG8_ikc/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:07:02.621Z",
+          "price_date": "2026-12-07"
         },
         {
-          "file": "Opal House at Lombard Square - Master Price List 29.10.2026.pdf",
-          "file_id": "1B-VqIXSYsyTs9VGKF58zWf3NVLRzPFVS",
-          "file_url": "https://drive.google.com/file/d/1B-VqIXSYsyTs9VGKF58zWf3NVLRzPFVS/view?usp=drivesdk",
-          "modified_at": "2026-10-29T08:41:35.566Z",
-          "price_date": "29.10.2026"
+          "file": "Myro House at Lombard Square - Master Price List 07.12.2026__ (1).pdf",
+          "file_id": "1WQcBAiAgZSh_qxVw2nk4UKPMPGxw5PNH",
+          "file_url": "https://drive.google.com/file/d/1WQcBAiAgZSh_qxVw2nk4UKPMPGxw5PNH/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:07:05.437Z",
+          "price_date": "2026-12-07"
         },
         {
-          "file": "Myro House at Lombard Square - Master Price List 29.10.2026.pdf",
-          "file_id": "14BPzYV3RDYGL0myloIRSkxuPJJdqFJNG",
-          "file_url": "https://drive.google.com/file/d/14BPzYV3RDYGL0myloIRSkxuPJJdqFJNG/view?usp=drivesdk",
-          "modified_at": "2026-10-29T08:41:27.733Z",
-          "price_date": "29.10.2026"
+          "file": "Opal House at Lombard Square - Master Price List 07.12.2026.pdf",
+          "file_id": "1P7U0zSAex2SCE6d1tRc44PDdCHvCIB2g",
+          "file_url": "https://drive.google.com/file/d/1P7U0zSAex2SCE6d1tRc44PDdCHvCIB2g/view?usp=drivesdk",
+          "modified_at": "2026-12-08T03:07:10.756Z",
+          "price_date": "2026-12-07"
         },
         {
           "file": "Fero House at Lombard Square - Master Price List 29.10.2026.pdf",
@@ -12910,9 +12933,31 @@
           "file_url": "https://drive.google.com/file/d/1I80ORCtNs0OcFQ6sO0jLRhKT2iQRGm15/view?usp=drivesdk",
           "modified_at": "2026-06-08T09:24:34.000Z",
           "price_date": "08.06.2026"
+        },
+        {
+          "file": "Opal House at Lombard Square - Master Price List 29.10.2026.pdf",
+          "file_id": "1B-VqIXSYsyTs9VGKF58zWf3NVLRzPFVS",
+          "file_url": "https://drive.google.com/file/d/1B-VqIXSYsyTs9VGKF58zWf3NVLRzPFVS/view?usp=drivesdk",
+          "modified_at": "2026-10-29T08:41:35.566Z",
+          "price_date": "29.10.2026"
+        },
+        {
+          "file": "Myro House at Lombard Square - Master Price List 29.10.2026.pdf",
+          "file_id": "14BPzYV3RDYGL0myloIRSkxuPJJdqFJNG",
+          "file_url": "https://drive.google.com/file/d/14BPzYV3RDYGL0myloIRSkxuPJJdqFJNG/view?usp=drivesdk",
+          "modified_at": "2026-10-29T08:41:27.733Z",
+          "price_date": "29.10.2026"
+        },
+        {
+          "file": "Rosa House at Lombard Square - Master Price List 29.10.2026.pdf",
+          "file_id": "1P4DS1-TN5j15dlH0b2Rh7nadFJdtFbe4",
+          "file_url": "https://drive.google.com/file/d/1P4DS1-TN5j15dlH0b2Rh7nadFJdtFbe4/view?usp=drivesdk",
+          "modified_at": "2026-10-29T08:41:43.928Z",
+          "price_date": "29.10.2026"
         }
       ],
-      "notes": []
+      "notes": [],
+      "public_notice": "Opal、Myro、Rosa按2026-12-07主价单更新，同楼栋早期日价单已从库存中去重。On Hold保留锁定状态；Unavailable按原件记录，不推断为已售。旧版未再列出的房源待开发商核实；Myro 7.2-09-06仅在旧PDF出现、未曾成功入库，本次未列出，保留待核实提示，不生成无关联房源的变动记录。"
     },
     "SW19 - Wimbledon Bridge House (London Square)": {
       "project": "SW19 - Wimbledon Bridge House (London Square)",
@@ -13745,13 +13790,6 @@
           "file_url": "https://drive.google.com/file/d/1bU-ZWguo2XuUbZ3yqpSX5MtX8-ugGoWo/view?usp=drivesdk",
           "modified_at": "2026-12-19T06:07:12.192Z",
           "price_date": "2026-12-13"
-        },
-        {
-          "file": "Coronation Square - CS Block D4 Price List - 16.08.2026.pdf",
-          "file_id": "13lWcQ3PsEBWmWyUqCd0H0hcDP6JautqY",
-          "file_url": "https://drive.google.com/file/d/13lWcQ3PsEBWmWyUqCd0H0hcDP6JautqY/view?usp=drivesdk",
-          "modified_at": "2026-08-19T03:52:38.354Z",
-          "price_date": "16.08.2026"
         }
       ],
       "old_files": [
@@ -13796,6 +13834,13 @@
           "file_url": "https://drive.google.com/file/d/1_fczqkeiE5mI_luJy91DlPlnPBc3FhDm/view?usp=drivesdk",
           "modified_at": "2026-08-11T01:46:45.346Z",
           "price_date": "26-08-10"
+        },
+        {
+          "file": "Coronation Square - CS Block D4 Price List - 16.08.2026.pdf",
+          "file_id": "13lWcQ3PsEBWmWyUqCd0H0hcDP6JautqY",
+          "file_url": "https://drive.google.com/file/d/13lWcQ3PsEBWmWyUqCd0H0hcDP6JautqY/view?usp=drivesdk",
+          "modified_at": "2026-08-19T03:52:38.354Z",
+          "price_date": "16.08.2026"
         }
       ],
       "notes": []
@@ -14353,5 +14398,5 @@
     }
   },
   "errors": [],
-  "published_at": "2026-12-19T15:08:59"
+  "published_at": "2026-12-19T15:45:19"
 }
