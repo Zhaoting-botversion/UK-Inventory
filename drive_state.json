@@ -14571,8 +14571,73 @@
       ],
       "notes": [],
       "public_notice": "价单原日期为2026-08-29，价格和库存待核实，仅作历史参考。原件可售／预订状态不代表当前确认库存。100、108、127号未再列出，移出当前库存、待开发商核实；既有独栋记录也保留待核实。"
+    },
+    "Hartland Village": {
+      "project": "Hartland Village",
+      "city": "Hampshire",
+      "developer": "Berkeley Group",
+      "cooperation_level": "未记录",
+      "cooperation_partner": "未记录",
+      "path": "UK 英国 / Others 其他 / Hampshire 汉普郡 / Hartland Village",
+      "folder_id": "1alNyUVZIGNMZWs90QF6o5RE06Av03RhN",
+      "folder_url": "https://drive.google.com/drive/folders/1alNyUVZIGNMZWs90QF6o5RE06Av03RhN",
+      "price_folder_id": "1P6tbjg7BOa-QPGX9ij48iquH7SFbMGa9",
+      "price_folder_url": "https://drive.google.com/drive/folders/1P6tbjg7BOa-QPGX9ij48iquH7SFbMGa9",
+      "old_price_folder_id": "14_CjPgE7P0cCzoRvEzx1N4MPuQG5DU6-",
+      "old_price_folder_url": "https://drive.google.com/drive/folders/14_CjPgE7P0cCzoRvEzx1N4MPuQG5DU6-",
+      "latest_files": [
+        {
+          "file": "Hartland Village - Phase 3.2 Pinewood Green West 24.08.26.pdf",
+          "file_id": "1sGoqYdvGcfzIq3BiXjxWtpTlwlmMCpxU",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1sGoqYdvGcfzIq3BiXjxWtpTlwlmMCpxU/0c97ceba63750c7b6ee4e76604538dcfedcb835776814256d42d086b920991b4.pdf",
+          "drive_file_url": "https://drive.google.com/file/d/1sGoqYdvGcfzIq3BiXjxWtpTlwlmMCpxU/view?usp=drivesdk",
+          "modified_at": "2026-08-31T09:02:31.120Z",
+          "price_date": "2026-08-24"
+        },
+        {
+          "file": "Hartland Village - Phase 3.1 Pinewood Green East 24.08.26.pdf",
+          "file_id": "1IPagw2uH_9jXkr8v4l976O5P8Lg4jJ55",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1IPagw2uH_9jXkr8v4l976O5P8Lg4jJ55/b4923e1085dd3a64e08bbfe0bc81b3a24a400cecc8ec45d9bded4f001efca706.pdf",
+          "drive_file_url": "https://drive.google.com/file/d/1IPagw2uH_9jXkr8v4l976O5P8Lg4jJ55/view?usp=drivesdk",
+          "modified_at": "2026-08-31T09:02:24.966Z",
+          "price_date": "2026-08-24"
+        },
+        {
+          "file": "Hartland Village - Phase 3.1 Apartment - Camellia Court__ 19.08.26.pdf",
+          "file_id": "1hZY9XxjTW42GoiNDvDif9i_PMUfd7HE_",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1hZY9XxjTW42GoiNDvDif9i_PMUfd7HE_/b54ed25e3b36c58905fb6a727529242193fc1a541bcbac3a020ef7ba67e030b3.pdf",
+          "drive_file_url": "https://drive.google.com/file/d/1hZY9XxjTW42GoiNDvDif9i_PMUfd7HE_/view?usp=drivesdk",
+          "modified_at": "2026-08-25T01:54:43.547Z",
+          "price_date": "2026-07-26"
+        }
+      ],
+      "old_files": [
+        {
+          "file": "Hartland Village - Phase 3.2 Pinewood Green West 01.08.26.pdf",
+          "file_id": "1TzbB4Rt64L7CfWhWKj9idIHWfy1_umRG",
+          "file_url": "https://drive.google.com/file/d/1TzbB4Rt64L7CfWhWKj9idIHWfy1_umRG/view?usp=drivesdk",
+          "modified_at": "2026-08-05T02:47:08.876Z",
+          "price_date": "01.08.26"
+        },
+        {
+          "file": "Hartland Village - Phase 3.1 Pinewood Green East 01.08.26.pdf",
+          "file_id": "1ijPryaKRCWHXSpPtpVfqTs4cv2JgjDUj",
+          "file_url": "https://drive.google.com/file/d/1ijPryaKRCWHXSpPtpVfqTs4cv2JgjDUj/view?usp=drivesdk",
+          "modified_at": "2026-08-05T02:47:00.545Z",
+          "price_date": "01.08.26"
+        },
+        {
+          "file": "Hartland Village - Phase 3.1 Apartment - Camellia Court__ 26.07.26.pdf",
+          "file_id": "1mxfpi7ARuNcgeV1NoFwCdnfoSVZetfMw",
+          "file_url": "https://drive.google.com/file/d/1mxfpi7ARuNcgeV1NoFwCdnfoSVZetfMw/view?usp=drivesdk",
+          "modified_at": "2026-08-05T02:46:53.997Z",
+          "price_date": "26.07.26"
+        }
+      ],
+      "notes": [],
+      "public_notice": "历史价单，价格和库存待核实，不计入当前确认可售。Pinewood Green East及West正文日期2026-08-24，有效期至2026-09-02；Camellia Court正文日期2026-07-26，有效期至2026-07-29（原文件名标为2026-08-19，与正文不符，采用正文日期）。三份均已过期。原件中的可售、预订、已售仅为当时状态；旧版484号已售记录保留在历史中。"
     }
   },
   "errors": [],
-  "published_at": "2026-12-19T16:01:27"
+  "published_at": "2026-12-19T16:12:09"
 }
