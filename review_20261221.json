@@ -728,5 +728,533 @@
     },
     "pending": true,
     "replace_truncated": true
+  },
+  "390": {
+    "project": "E3 - Oxbow · kantha quarter",
+    "source": "Kantha Quarter pricelist May 2026.pdf",
+    "label": "2026-05",
+    "notice": "Kantha Quarter 5 月价单标注 26 套 Available。补录 1.01，1.12 已预订，6.11 已售。预计 2029 年第一至二季度交付。",
+    "changes": {
+      "1.01": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "512500",
+        "status": "Available",
+        "bedroom": "1",
+        "floor": "1",
+        "internal_area": "558",
+        "tenure": "999 years"
+      },
+      "1.03": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "710000",
+        "status": "Available",
+        "bedroom": "2",
+        "floor": "1",
+        "internal_area": "840",
+        "tenure": "999 years"
+      },
+      "1.04": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "620000",
+        "status": "Available",
+        "bedroom": "2",
+        "floor": "1",
+        "internal_area": "770",
+        "tenure": "999 years"
+      },
+      "1.05": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "440000",
+        "status": "Available",
+        "bedroom": "1",
+        "floor": "1",
+        "internal_area": "561",
+        "tenure": "999 years"
+      },
+      "1.06": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "550000",
+        "status": "Available",
+        "bedroom": "2",
+        "floor": "1",
+        "internal_area": "687",
+        "tenure": "999 years"
+      },
+      "1.07": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "690000",
+        "status": "Available",
+        "bedroom": "2",
+        "floor": "1",
+        "internal_area": "888",
+        "tenure": "999 years"
+      },
+      "1.08": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "457500",
+        "status": "Available",
+        "bedroom": "1",
+        "floor": "1",
+        "internal_area": "540",
+        "tenure": "999 years"
+      },
+      "1.09": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "635000",
+        "status": "Available",
+        "bedroom": "2",
+        "floor": "1",
+        "internal_area": "802",
+        "tenure": "999 years"
+      },
+      "1.10": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "680000",
+        "status": "Available",
+        "bedroom": "2",
+        "floor": "1",
+        "internal_area": "802",
+        "tenure": "999 years"
+      },
+      "1.11": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "502500",
+        "status": "Available",
+        "bedroom": "1",
+        "floor": "1",
+        "internal_area": "540",
+        "tenure": "999 years"
+      },
+      "1.12": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "",
+        "status": "Reserved",
+        "bedroom": "Studio",
+        "floor": "1",
+        "internal_area": "466",
+        "tenure": "999 years"
+      },
+      "3.01": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "482500",
+        "status": "Available",
+        "bedroom": "1",
+        "floor": "3",
+        "internal_area": "558",
+        "tenure": "999 years"
+      },
+      "3.03": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "682500",
+        "status": "Available",
+        "bedroom": "2",
+        "floor": "3",
+        "internal_area": "840",
+        "tenure": "999 years"
+      },
+      "3.05": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "467500",
+        "status": "Available",
+        "bedroom": "1",
+        "floor": "3",
+        "internal_area": "561",
+        "tenure": "999 years"
+      },
+      "3.06": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "565000",
+        "status": "Available",
+        "bedroom": "2",
+        "floor": "3",
+        "internal_area": "687",
+        "tenure": "999 years"
+      },
+      "3.07": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "697500",
+        "status": "Available",
+        "bedroom": "2",
+        "floor": "3",
+        "internal_area": "885",
+        "tenure": "999 years"
+      },
+      "3.08": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "467500",
+        "status": "Available",
+        "bedroom": "1",
+        "floor": "3",
+        "internal_area": "540",
+        "tenure": "999 years"
+      },
+      "3.09": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "650000",
+        "status": "Available",
+        "bedroom": "2",
+        "floor": "3",
+        "internal_area": "802",
+        "tenure": "999 years"
+      },
+      "3.12": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "442500",
+        "status": "Available",
+        "bedroom": "Studio",
+        "floor": "3",
+        "internal_area": "466",
+        "tenure": "999 years"
+      },
+      "6.01": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "507500",
+        "status": "Available",
+        "bedroom": "1",
+        "floor": "6",
+        "internal_area": "558",
+        "tenure": "999 years"
+      },
+      "6.03": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "715000",
+        "status": "Available",
+        "bedroom": "2",
+        "floor": "6",
+        "internal_area": "840",
+        "tenure": "999 years"
+      },
+      "6.05": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "482500",
+        "status": "Available",
+        "bedroom": "1",
+        "floor": "6",
+        "internal_area": "561",
+        "tenure": "999 years"
+      },
+      "6.06": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "587500",
+        "status": "Available",
+        "bedroom": "2",
+        "floor": "6",
+        "internal_area": "687",
+        "tenure": "999 years"
+      },
+      "6.10": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "692500",
+        "status": "Available",
+        "bedroom": "2",
+        "floor": "6",
+        "internal_area": "802",
+        "tenure": "999 years"
+      },
+      "6.11": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "",
+        "status": "Sold",
+        "bedroom": "1",
+        "floor": "6",
+        "internal_area": "540",
+        "tenure": "999 years"
+      },
+      "8.01": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "517500",
+        "status": "Available",
+        "bedroom": "1",
+        "floor": "8",
+        "internal_area": "558",
+        "tenure": "999 years"
+      },
+      "8.04": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "672500",
+        "status": "Available",
+        "bedroom": "2",
+        "floor": "8",
+        "internal_area": "772",
+        "tenure": "999 years"
+      },
+      "8.06": {
+        "estimated_completion": "Q1/Q2 2029",
+        "price": "840000",
+        "status": "Available",
+        "bedroom": "3",
+        "floor": "8",
+        "internal_area": "1052",
+        "tenure": "999 years"
+      }
+    },
+    "pending": true
+  },
+  "930": {
+    "project": "SE1 - The Edit · the edit",
+    "source": "The Edit Price List 13.10.pdf",
+    "label": "2026-10-13",
+    "notice": "The Edit 10 月 13 日版价单列价 20 套，预计 2028 年第二至三季度交付。A.12.04、A.17.04 为三房加书房。",
+    "changes": {
+      "A.08.02": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "481",
+        "bedroom": "Studio"
+      },
+      "A.10.01": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "440",
+        "bedroom": "Studio"
+      },
+      "A.11.01": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "440",
+        "bedroom": "Studio"
+      },
+      "A.04.01": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "643",
+        "bedroom": "1"
+      },
+      "A.11.03": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "561",
+        "bedroom": "1"
+      },
+      "A.12.02": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "561",
+        "bedroom": "1"
+      },
+      "A.07.01": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "643",
+        "bedroom": "1"
+      },
+      "A.10.03": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "656",
+        "bedroom": "1"
+      },
+      "A.10.08": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "568",
+        "bedroom": "1"
+      },
+      "A.18.02": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "561",
+        "bedroom": "1"
+      },
+      "A.12.03": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "656",
+        "bedroom": "1"
+      },
+      "A.10.04": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "656",
+        "bedroom": "1"
+      },
+      "A.16.06": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "568",
+        "bedroom": "1"
+      },
+      "A.18.03": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "656",
+        "bedroom": "1"
+      },
+      "A.20.06": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "568",
+        "bedroom": "1"
+      },
+      "A.03.02": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "1086",
+        "bedroom": "2"
+      },
+      "A.04.02": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "1086",
+        "bedroom": "2"
+      },
+      "A.08.03": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "787",
+        "bedroom": "2"
+      },
+      "A.07.05": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "779",
+        "bedroom": "2"
+      },
+      "A.08.05": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "779",
+        "bedroom": "2"
+      },
+      "A.11.05": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "832",
+        "bedroom": "2"
+      },
+      "A.16.01": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "981",
+        "bedroom": "2"
+      },
+      "A.20.01": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "981",
+        "bedroom": "2"
+      },
+      "A.16.05": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "818",
+        "bedroom": "2"
+      },
+      "A.12.04": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "1594",
+        "bedroom": "3"
+      },
+      "A.14.04": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "1594",
+        "bedroom": "3"
+      },
+      "A.17.04": {
+        "estimated_completion": "Q2/Q3 2028",
+        "internal_area": "1594",
+        "bedroom": "3"
+      }
+    },
+    "pending": true
+  },
+  "563": {
+    "project": "W1H - The Bryanston-completed · the bryanston hyde park sample",
+    "source": "The Bryanston · 项目官网户型起价",
+    "label": "2026-12-21",
+    "notice": "官网按户型公布起价。5 月样本中的 18 套报价及 2 套面询仅供参考，未计入可售房源。",
+    "changes": {
+      "11.01": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "11.02": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "12.01": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "12.02": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "16.01": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "17.01": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "2.02": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "2.03": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "2.04": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "2.08": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "3.05": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "4.04": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "4.05": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "5.01": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "5.02": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "5.04": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "5.05": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "7.01": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "7.02": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      },
+      "8.01": {
+        "price": "",
+        "status": "待核实 · 样本价单"
+      }
+    },
+    "pending": true,
+    "guide": [
+      [
+        "一房",
+        2700000
+      ],
+      [
+        "两房",
+        4950000
+      ],
+      [
+        "三房",
+        8000000
+      ],
+      [
+        "三房带书房",
+        17900000
+      ]
+    ],
+    "guide_url": "https://thebryanston.co.uk/"
+  },
+  "1035": {
+    "project": "SW8 - DAMAC Tower Nine Elms · damac tower nine elms london",
+    "source": "DAMAC TOWER NINE ELMS LONDON_Availability.pdf",
+    "label": "2026-09-01",
+    "notice": "9 月 1 日可售清单列价 15 套。其中 10 套与 OpenHouse 同房号同价。3406、1807、1907、2107、4704 仅据价单，需确认。",
+    "changes": {},
+    "pending": true,
+    "price_only": [
+      "3406",
+      "1807",
+      "1907",
+      "2107",
+      "4704"
+    ]
   }
 }

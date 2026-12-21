@@ -51,6 +51,25 @@ def apply_review(db):
     return notices
 
 
+def reviewed_catalog(state, notices):
+    """Only add missing public metadata. Do not publish new private document links."""
+    projects = state["projects"]
+    for name, date, modified, filename in [
+        ("SW8 - DAMAC Tower Nine Elms", "2026-09-01", "2026-09-02T06:00:25.662Z",
+         "DAMAC TOWER NINE ELMS LONDON_Availability.pdf"),
+        ("SE1 - The Edit", "2026-10-13", "2026-10-14T01:08:46.953Z", "The Edit Price List 13.10.pdf"),
+    ]:
+        if name not in notices:
+            continue
+        project = projects.setdefault(name, {"city": "London", "developer": "DAMAC"} if name.startswith("SW8") else {})
+        existing = project.get("latest_files", [])
+        if existing and (len(existing) != 1 or existing[0].get("file") != "The Edit Price List - 17.08.2026.pdf"):
+            continue
+        project.setdefault("old_files", []).extend(existing)
+        project["latest_files"] = [{"file": filename, "price_date": date, "modified_at": modified}]
+    return state
+
+
 @contextmanager
 def reviewed_export(app):
     originals = {k: getattr(app, k) for k in ("current_units", "recent_events", "version_summary")}
@@ -58,11 +77,14 @@ def reviewed_export(app):
         db = Path(td) / "review.sqlite"
         shutil.copyfile(app.UNIT_DB_PATH, db)
         notices = apply_review(db)
+        reader = app.read_drive_state
         try:
+            app.read_drive_state = lambda: reviewed_catalog(reader(), notices)
             for key, fn in originals.items():
                 setattr(app, key, partial(fn, path=db))
             yield notices
         finally:
+            app.read_drive_state = reader
             for key, fn in originals.items():
                 setattr(app, key, fn)
             # Release SQLite handles held by the readers before Windows unlinks the file.
@@ -84,12 +106,19 @@ def project_page(body, name, rows):
     if not rows:
         return body
 
+    sources = json.loads(BATCH.read_text(encoding="utf-8"))
+    info = next(x for x in sources.values() if x["project"].split(" · ")[0] == name)
+    guide = info.get("guide")
+    only = info.get("price_only")
+
     def cell(value):
         return '<td>' + escape(str(value if value is not None and value != "" else "—")) + '</td>'
 
     def unit_row(row):
         kind = row["availability"]
         label = {"available": "价单列价", "reserved": "已预订", "sold": "已售"}.get(kind, row["status"])
+        if only and kind == "available":
+            label = "仅价单列价" if row["unit"].split("/")[-1] in only else "同号同价挂牌"
         amount = row["price_number"] if kind == "available" else None
         cells = [row["unit"], row["bedroom"], row["floor"], f'{row["area_sqft"]:g}' if row["area_sqft"] else "",
                  f"£{amount:,.0f}" if amount else "", label]
@@ -100,6 +129,13 @@ def project_page(body, name, rows):
     table = ('<section id="review-20261221"><h2>房源核对 · 2026-12-21</h2>'
              '<div style="overflow-x:auto"><table><thead>' + head + '</thead><tbody>'
              + "".join(unit_row(row) for row in rows) + '</tbody></table></div></section>')
+    if guide:
+        link = escape(info["guide_url"], quote=True)
+        lines = "".join("<tr>" + cell(bed) + cell(f"£{price:,} 起") + "</tr>" for bed, price in guide)
+        table = ('<section id="review-20261221"><h2>户型参考起价 · 2026-12-21</h2>'
+                 '<table><thead><tr><th>户型</th><th>官网起价</th></tr></thead><tbody>'
+                 + lines + '</tbody></table><p><a href="' + link + '" rel="noreferrer" target="_blank">'
+                 '查看开发商官网</a> · 具体房号、家具及成交条件请另询。</p></section>')
     page = body.decode("utf-8")
     marker = '<div class="grid">'
     if marker not in page:
