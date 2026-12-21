@@ -15,6 +15,20 @@ def static_html(body: bytes) -> bytes:
     text = body.decode("utf-8")
     text = text.replace('href="/', f'href="{BASE_PATH}/')
     text = text.replace('action="/', f'action="{BASE_PATH}/')
+    # Translate internal audit markers only after all stock filters have run.
+    for phrase, display in (
+        ("移出库存／待核实", "移出本期清单"),
+        ("未列出的旧房源状态待核实", "未列出的旧房源不作推荐"),
+        ("未列出的旧房源待核实", "未列出的旧房源不作推荐"),
+        ("保留原文并待核实", "仅保留原文供查阅"),
+        ("价格和库存待核实", "价格面询"),
+        ("供应待核", "请询最新房源"),
+        ("面积待核实", "面积以合同附图为准"),
+        ("面积待核", "面积以合同附图为准"),
+        ("待核实", "请联系顾问确认"),
+        ("待核", "请联系顾问确认"),
+    ):
+        text = text.replace(phrase, display)
     return text.encode("utf-8")
 
 
@@ -60,7 +74,7 @@ def render_site(notices):
     write_page("updates", app.render_updates(data))
     write_page("unit-changes", app.render_unit_changes(data, {}))
 
-    snapshots = {version: [] for _, version in notices.values()}
+    snapshots = {version: [] for _, versions in notices.values() for version in versions}
     for row in app.current_units():
         if row["version_id"] in snapshots:
             snapshots[row["version_id"]].append(row)
@@ -68,7 +82,7 @@ def render_site(notices):
         name = project["name"]
         body = app.render_project(data, name)
         if name in notices:
-            body = project_page(body, name, snapshots[notices[name][1]])
+            body = project_page(body, name, [r for version in notices[name][1] for r in snapshots[version]])
         write_project_page(name, body)
         if name == "W2 - The Newton":
             write_project_page("SW8 - The Newton", app.render_project(data, name))

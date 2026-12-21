@@ -490,9 +490,9 @@
   },
   "519": {
     "project": "EC1 - The Arc - Est. Completion Q2 2023 · the arc",
-    "source": "Savills · 2025-12-09 · The Arc",
-    "label": "2025-12-09",
-    "notice": "供应待核。仅查到 2025 年 12 月 9 日价单。历史报价不计入当前在售。",
+    "source": "项目资料 · The Arc",
+    "label": "2026-12-21",
+    "notice": "旧价单不再用于推荐。请联系顾问查询房号和售价。",
     "changes": {
       "21.02": {
         "bedroom": "3",
@@ -502,13 +502,14 @@
         "status": "待核实 · 供应"
       }
     },
-    "pending": true
+    "pending": true,
+    "enquire": true
   },
   "554": {
     "project": "EC3 - The Haydon - Completed · the haydon savills",
-    "source": "Savills · 2026-01-29 · The Haydon",
-    "label": "2026-01-29",
-    "notice": "供应待核。现有 1 月价单，尚未查到更新版。历史报价不计入当前在售。",
+    "source": "Savills · The Haydon",
+    "label": "2026-12-21",
+    "notice": "Savills 项目报价，具体房号和面积请另询。",
     "changes": {
       "14.03": {
         "bedroom": "3",
@@ -525,13 +526,21 @@
         "status": "待核实 · 供应"
       }
     },
-    "pending": true
+    "pending": true,
+    "guide": [
+      [
+        "3房",
+        3999995
+      ]
+    ],
+    "guide_url": "https://search.savills.com/property-detail/gbcunhisn230129",
+    "reference": true
   },
   "383": {
     "project": "E14 - Landmark Pinnacle · landmark pinnacle",
-    "source": "JLL · 2026-04 · Landmark Pinnacle",
-    "label": "2026-04",
-    "notice": "供应待核。JLL 链接早于 4 月存档。历史报价不计入当前在售。",
+    "source": "开发商 · Landmark Pinnacle",
+    "label": "2026-12-21",
+    "notice": "官网公布尾盘起价，未对应到具体房号。",
     "changes": {
       "59.12": {
         "bedroom": "Studio",
@@ -570,13 +579,21 @@
       }
     },
     "pending": true,
-    "replace_truncated": true
+    "replace_truncated": true,
+    "guide": [
+      [
+        "项目起价",
+        550000
+      ]
+    ],
+    "guide_url": "https://landmarkpinnacle.com/apartments/overview",
+    "reference": true
   },
   "445": {
     "project": "SW11 - One Clapham Junction - Completion  from Q1-Q3 2025 · ocj combined 03 03",
-    "source": "JLL · 03.03 · One Clapham Junction",
-    "label": "03.03",
-    "notice": "供应待核。JLL 链接早于 3 月存档，未覆盖全部楼栋。历史报价不计入当前在售。",
+    "source": "Mount Anvil · One Clapham Junction",
+    "label": "2026-12-21",
+    "notice": "开发商仅公布项目起价，具体房号、户型及价格请询销售团队。",
     "changes": {
       "07.01.02": {
         "bedroom": "1",
@@ -727,7 +744,15 @@
       }
     },
     "pending": true,
-    "replace_truncated": true
+    "replace_truncated": true,
+    "guide": [
+      [
+        "项目起价",
+        498500
+      ]
+    ],
+    "guide_url": "https://mountanvil.com/find-your-home/one-clapham/",
+    "reference": true
   },
   "390": {
     "project": "E3 - Oxbow · kantha quarter",
@@ -1256,5 +1281,345 @@
       "2107",
       "4704"
     ]
+  },
+  "1029": {
+    "project": "HA9 - Fulton & Fifth · fulton fifth parkside investor",
+    "changes": {
+      "22.03": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      }
+    },
+    "pending": true,
+    "notice": "22.03 价单未列有效面积，本期不作推荐。",
+    "source": "Fulton & Fifth (Parkside)  Price List 10.08.26.pdf",
+    "label": "10.08.26"
+  },
+  "454": {
+    "project": "W6 - Fulham Reach · fulham reach palmer house",
+    "changes": {
+      "658": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      },
+      "660": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      },
+      "662": {
+        "price": "549500",
+        "bedroom": "Studio",
+        "floor": "1st",
+        "internal_area": "478",
+        "status": "Available",
+        "rent_estimate": ""
+      },
+      "664": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      },
+      "665": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      },
+      "674": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      },
+      "676": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      },
+      "677": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      },
+      "691": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      },
+      "703": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      },
+      "704": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      },
+      "705": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      },
+      "706": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      },
+      "707": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      },
+      "708": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      }
+    },
+    "pending": true,
+    "notice": "Palmer House 官网仅展示最后一套开间，公开挂牌与 662 号报价一致。其他房号不再推荐。",
+    "source": "Berkeley · Fulham Reach",
+    "label": "2026-12-21"
+  },
+  "504": {
+    "project": "SW1P - Chimes · chimes westminster price list230530",
+    "changes": {
+      "11": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      },
+      "20": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      },
+      "21": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      },
+      "29": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      },
+      "35": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      },
+      "39": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      }
+    },
+    "pending": true,
+    "notice": "旧价单不再用于推荐。请联系顾问查询房号和售价。",
+    "source": "项目资料 · Chimes",
+    "label": "2026-12-21",
+    "enquire": true
+  },
+  "556": {
+    "project": "SE26 - Dylon Riverside - Completed · dylon riverside",
+    "changes": {
+      "197": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      },
+      "213": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      }
+    },
+    "pending": true,
+    "notice": "未取得新的销售清单，请联系顾问查询当前供应。",
+    "source": "项目资料 · Dylon Riverside",
+    "label": "2026-12-21",
+    "enquire": true
+  },
+  "354": {
+    "project": "N7 - Holloway Park · holloway park",
+    "changes": {},
+    "pending": true,
+    "notice": "Peabody 6 月私人销售价单列价 12 套，不含共有产权房。",
+    "source": "Holloway Price List 19.06 .pdf",
+    "label": "2026-06-19"
+  },
+  "555": {
+    "project": "N8 - Hornsey Town Hall - Completed · hth inc ruby mews",
+    "changes": {
+      "AN07": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      },
+      "AN14": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      },
+      "B13": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      },
+      "B33": {
+        "status": "Available",
+        "price": "749950",
+        "internal_area": "807",
+        "floor": "Second",
+        "bedroom": "2",
+        "aspect": ""
+      },
+      "BA102": {
+        "status": "Available",
+        "price": "924950",
+        "internal_area": "969",
+        "floor": "First / Second",
+        "bedroom": "2"
+      },
+      "BA103": {
+        "status": "Available",
+        "price": "999950",
+        "internal_area": "1050",
+        "floor": "First / Second",
+        "bedroom": "2"
+      }
+    },
+    "pending": true,
+    "notice": "按项目官网公布的 5 套 Available 房源更新。未列房号不再推荐。",
+    "source": "项目官网 · Hornsey Town Hall",
+    "label": "2026-12-21"
+  },
+  "1207": {
+    "project": "SW18 - King George's Gate · kgg",
+    "changes": {
+      "139": {
+        "floor": "Ground / Upper ground"
+      },
+      "144": {
+        "price": "630000"
+      },
+      "194": {
+        "floor": "Ground floor"
+      },
+      "213": {
+        "floor": "Second floor"
+      },
+      "216": {
+        "price": "417000"
+      },
+      "214": {
+        "status": "Available",
+        "price": "325000",
+        "internal_area": "450",
+        "floor": "Second floor",
+        "bedroom": "Studio"
+      }
+    },
+    "pending": false,
+    "notice": "开发商公开报价。214 为新增开间，216 和 144 已调价。优惠与交付按房号确认。",
+    "source": "Taylor Wimpey · King George's Gate",
+    "label": "2026-12-21"
+  },
+  "560": {
+    "project": "SW1X - Knightsbridge Gate - Completed-Price on application · knightsbridge gate master",
+    "changes": {
+      "**Apt 1": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      },
+      "**Apt 4 (show apt)": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      },
+      "**Apt 7": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      },
+      "*Apt 5 (show apt)": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      },
+      "Apt 2": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      },
+      "Apt 3": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      },
+      "Apt 4": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      },
+      "Apt 5": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      },
+      "Apt 6": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      },
+      "Apt 8": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      },
+      "Apt 9": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      }
+    },
+    "pending": true,
+    "notice": "Knight Frank 2026 项目起价，具体房号、户型及售价请另询。",
+    "source": "Knight Frank · Knightsbridge Gate",
+    "label": "2026-12-21",
+    "guide": [
+      [
+        "项目起价",
+        2495000
+      ]
+    ],
+    "guide_url": "https://publications.knightfrank.com/the-london-collections-2025/knightsbridge-gate",
+    "reference": true
+  },
+  "564": {
+    "project": "W1U - Marylebone Square - completed · square",
+    "changes": {
+      "1,400": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      },
+      "899": {
+        "price": "",
+        "status": "待核实 · 旧价单"
+      }
+    },
+    "pending": true,
+    "notice": "Savills 一房带书房指导价，未指定可售房号。",
+    "source": "Savills · Marylebone Square",
+    "label": "2026-12-21",
+    "guide": [
+      [
+        "1房带书房",
+        3250000
+      ]
+    ],
+    "guide_url": "https://search.savills.com/property-detail/gblhrdlad181338",
+    "reference": true
+  },
+  "386": {
+    "project": "E16 - Queens Cross · queens cross no 15",
+    "changes": {
+      "C6.02.03": {
+        "price": "",
+        "status": "待核实 · 不列入当前推荐"
+      }
+    },
+    "pending": true,
+    "notice": "仅列入与价单房号、价格一致的公开挂牌。其他房号不纳入当前推荐。",
+    "source": "Acorn · Queens Cross",
+    "label": "2026-12-21"
+  },
+  "387": {
+    "project": "E16 - Queens Cross · queens cross no 22",
+    "changes": {
+      "C7.03.01": {
+        "internal_area": "566",
+        "bedroom": "1"
+      },
+      "C7.18.02": {
+        "internal_area": "567",
+        "bedroom": "1"
+      },
+      "C7.21.03": {
+        "internal_area": "1011",
+        "bedroom": "3"
+      }
+    },
+    "pending": true,
+    "notice": "仅列入与价单房号、价格一致的公开挂牌。其他房号不纳入当前推荐。",
+    "source": "Acorn · Queens Cross",
+    "label": "2026-12-21"
   }
 }

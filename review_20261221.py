@@ -47,7 +47,9 @@ def apply_review(db):
                     WHERE project_name=(SELECT project_name FROM pricelist_versions WHERE id=?)
                     AND project_name LIKE 'TW9 - Richmond Square · %' AND id<=?
                     AND distribution_scope='STANDARD'""", (prior, prior))
-        notices[project.split(" · ")[0]] = (item["notice"], new_id)
+        key = project.split(" · ")[0]
+        versions = notices.setdefault(key, (item["notice"], []))[1]
+        versions.append(new_id)
     return notices
 
 
@@ -117,6 +119,8 @@ def project_page(body, name, rows):
     def unit_row(row):
         kind = row["availability"]
         label = {"available": "价单列价", "reserved": "已预订", "sold": "已售"}.get(kind, row["status"])
+        if "待核实" in label:
+            label = "本期未列入推荐"
         if only and kind == "available":
             label = "仅价单列价" if row["unit"].split("/")[-1] in only else "同号同价挂牌"
         amount = row["price_number"] if kind == "available" else None
@@ -129,6 +133,8 @@ def project_page(body, name, rows):
     table = ('<section id="review-20261221"><h2>房源核对 · 2026-12-21</h2>'
              '<div style="overflow-x:auto"><table><thead>' + head + '</thead><tbody>'
              + "".join(unit_row(row) for row in rows) + '</tbody></table></div></section>')
+    if info.get("enquire"):
+        table = '<section id="review-20261221"><h2>价格面询</h2><p>请联系顾问获取可售房号与最新售价。</p></section>'
     if guide:
         link = escape(info["guide_url"], quote=True)
         lines = "".join("<tr>" + cell(bed) + cell(f"£{price:,} 起") + "</tr>" for bed, price in guide)
@@ -136,6 +142,10 @@ def project_page(body, name, rows):
                  '<table><thead><tr><th>户型</th><th>官网起价</th></tr></thead><tbody>'
                  + lines + '</tbody></table><p><a href="' + link + '" rel="noreferrer" target="_blank">'
                  '查看开发商官网</a> · 具体房号、家具及成交条件请另询。</p></section>')
+        if info.get("reference"):
+            table = table.replace("户型参考起价", "参考报价").replace("官网起价", "参考报价").replace("查看开发商官网", "查看报价来源")
+            if info["guide"][0][0] in ("1房带书房", "3房"):
+                table = table.replace(" 起</td>", "</td>")
     page = body.decode("utf-8")
     marker = '<div class="grid">'
     if marker not in page:
