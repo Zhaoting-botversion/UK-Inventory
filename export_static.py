@@ -4,6 +4,7 @@ import shutil
 from pathlib import Path
 from urllib.parse import quote
 import app
+from review_20261221 import annotate, project_page, reviewed_export
 
 
 SITE_DIR = Path(__file__).resolve().parent / "site"
@@ -46,16 +47,29 @@ def main() -> None:
 
     # Verified Savills snapshots are now stored in the published database and
     # Drive state. Render them directly so builds preserve their download links.
+    with reviewed_export(app) as notices:
+        render_site(notices)
+
+
+def render_site(notices):
     data = app.build_data()
+    annotate(data, notices)
     write_page("", app.render_dashboard(data))
     write_page("projects", app.render_projects(data, {}))
     write_page("units", app.render_units(data, {}))
     write_page("updates", app.render_updates(data))
     write_page("unit-changes", app.render_unit_changes(data, {}))
 
+    snapshots = {version: [] for _, version in notices.values()}
+    for row in app.current_units():
+        if row["version_id"] in snapshots:
+            snapshots[row["version_id"]].append(row)
     for project in data["projects"]:
         name = project["name"]
-        write_project_page(name, app.render_project(data, name))
+        body = app.render_project(data, name)
+        if name in notices:
+            body = project_page(body, name, snapshots[notices[name][1]])
+        write_project_page(name, body)
         if name == "W2 - The Newton":
             write_project_page("SW8 - The Newton", app.render_project(data, name))
 

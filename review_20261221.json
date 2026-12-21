@@ -1,0 +1,732 @@
+{
+  "440": {
+    "project": "SE1 - Brigade Court · brigade court",
+    "source": "CBRE · 网盘修改 2026-10-26 · Brigade Court",
+    "label": "2026-10-26",
+    "notice": "CBRE · 网盘修改 2026-10-26，列价 12 套。5 号 Walton-Clarke House 已预订，5 号 Davies House 仍列价。",
+    "changes": {
+      "5 - Walton-Clarke House": {
+        "bedroom": "1",
+        "floor": "3rd",
+        "internal_area": "721",
+        "price": "",
+        "status": "RESERVED",
+        "aspect": "East"
+      },
+      "2 - Walton-Clarke House": {
+        "status": "待核实 · 原 Under Offer，新价单未列",
+        "price": ""
+      }
+    }
+  },
+  "1221": {
+    "project": "E14 - One Park Drive &10 Park Drive- - Completed · one park drive penthouses",
+    "source": "CBRE · 价单 2026-10-26 · One Park Drive &10 Park Drive",
+    "label": "2026-10-26",
+    "notice": "CBRE · 价单 2026-10-26，列价 3 套。仅核对 One Park Drive 顶层公寓。5606 已预订。",
+    "changes": {}
+  },
+  "430": {
+    "project": "W1W - 19 Bolsover Street · 19 bolsover street",
+    "source": "CBRE · 网盘修改 2026-02-05 · 19 Bolsover Street",
+    "label": "2026-02-05",
+    "notice": "CBRE · 网盘修改 2026-02-05，列价 1 套。",
+    "changes": {}
+  },
+  "508": {
+    "project": "WC2R - Strand Chamber · strand chambers",
+    "source": "CBRE · 网盘修改 2026-06-29 · Strand Chamber",
+    "label": "2026-06-29",
+    "notice": "CBRE · 网盘修改 2026-06-29，列价 0 套。两套顶层公寓均已预订，其余房源已售或已预订。",
+    "changes": {
+      "Penthouse 226 Strand": {
+        "bedroom": "2",
+        "floor": "4",
+        "internal_area": "818",
+        "price": "",
+        "status": "RESERVED"
+      },
+      "Penthouse 2": {
+        "bedroom": "2",
+        "floor": "2 & 3",
+        "internal_area": "1079",
+        "price": "",
+        "status": "RESERVED"
+      },
+      "Penthouse 1": {
+        "status": "SOLD",
+        "price": ""
+      }
+    }
+  },
+  "570": {
+    "project": "SE11 - Graphite Square · graphite square",
+    "source": "CBRE · 网盘修改 2026-06-17 · Graphite Square",
+    "label": "2026-06-17",
+    "notice": "CBRE · 网盘修改 2026-06-17，列价 42 套。",
+    "changes": {}
+  },
+  "1032": {
+    "project": "W1U - Marylebone Mansions · marylebone mansions",
+    "source": "CBRE / JLL · 2026-06 / 08 · Marylebone Mansions",
+    "label": "2026-08",
+    "notice": "CBRE / JLL · 2026-06 / 08，列价 3 套。CBRE 与 JLL 资料有差异，1、7 号户型及 5 号面积待核。",
+    "changes": {
+      "1": {
+        "bedroom": "1",
+        "floor": "LG",
+        "internal_area": "678",
+        "price": "",
+        "status": "待核实 · 户型"
+      },
+      "7*": {
+        "bedroom": "1",
+        "floor": "G / LG",
+        "internal_area": "796",
+        "price": "",
+        "status": "待核实 · 户型"
+      },
+      "5": {
+        "bedroom": "2",
+        "floor": "G / LG",
+        "internal_area": "1076",
+        "price": "",
+        "status": "待核实 · 面积"
+      }
+    }
+  },
+  "572": {
+    "project": "NW10 - Twyford Park · twyford park",
+    "source": "CBRE · 价单 2026-10-08 · Twyford Park",
+    "label": "2026-10-08",
+    "notice": "CBRE · 价单 2026-10-08，列价 12 套。J.00.10 已预订。G.00.01 未列在新版价单中，供应待核。",
+    "changes": {
+      "J.00.01": {
+        "bedroom": "Studio",
+        "floor": "0",
+        "internal_area": "409",
+        "price": "349950",
+        "status": "Available",
+        "service_charge": "£168 PCM",
+        "rent_estimate": "£1500 PCM"
+      },
+      "J.02.07": {
+        "bedroom": "Studio",
+        "floor": "2",
+        "internal_area": "412",
+        "price": "362500",
+        "status": "Available",
+        "service_charge": "£168 PCM",
+        "rent_estimate": "£1500 PCM"
+      },
+      "J.01.05": {
+        "bedroom": "1",
+        "floor": "1",
+        "internal_area": "522",
+        "price": "420000",
+        "status": "Available",
+        "service_charge": "£214 PCM",
+        "rent_estimate": "£1900 PCM"
+      },
+      "J.02.05": {
+        "bedroom": "1",
+        "floor": "2",
+        "internal_area": "523",
+        "price": "427500",
+        "status": "Available",
+        "service_charge": "£214 PCM",
+        "rent_estimate": "£1900 PCM"
+      },
+      "J.03.01": {
+        "bedroom": "1",
+        "floor": "3",
+        "internal_area": "554",
+        "price": "440000",
+        "status": "Available",
+        "service_charge": "£224 PCM",
+        "rent_estimate": "£1925 PCM"
+      },
+      "J.00.11": {
+        "bedroom": "2",
+        "floor": "0",
+        "internal_area": "661",
+        "price": "495000",
+        "status": "Available",
+        "service_charge": "£270 PCM",
+        "rent_estimate": "£2200 PCM"
+      },
+      "J.01.04": {
+        "bedroom": "2",
+        "floor": "1",
+        "internal_area": "705",
+        "price": "525000",
+        "status": "Available",
+        "service_charge": "£279 PCM",
+        "rent_estimate": "£2250 PCM"
+      },
+      "J.00.10": {
+        "bedroom": "2",
+        "floor": "0",
+        "internal_area": "759",
+        "price": "",
+        "status": "RESERVED"
+      },
+      "J.03.10": {
+        "bedroom": "2",
+        "floor": "3",
+        "internal_area": "817",
+        "price": "607500",
+        "status": "Available",
+        "service_charge": "£332 PCM",
+        "rent_estimate": "£2425 PCM"
+      },
+      "J.04.02": {
+        "bedroom": "2",
+        "floor": "4",
+        "internal_area": "819",
+        "price": "610000",
+        "status": "Available",
+        "service_charge": "£333 PCM",
+        "rent_estimate": "£2425 PCM"
+      },
+      "J.04.08": {
+        "bedroom": "3",
+        "floor": "4",
+        "internal_area": "915",
+        "price": "699000",
+        "status": "Available",
+        "service_charge": "£373 PCM",
+        "rent_estimate": "£2950 PCM"
+      },
+      "H.00.02": {
+        "bedroom": "3",
+        "floor": "N/A",
+        "internal_area": "1030",
+        "price": "935000",
+        "status": "Available",
+        "service_charge": "£127 PCM",
+        "rent_estimate": "£3450 PCM"
+      },
+      "H.00.01": {
+        "bedroom": "3",
+        "floor": "N/A",
+        "internal_area": "1032",
+        "price": "960000",
+        "status": "Available",
+        "service_charge": "£127 PCM",
+        "rent_estimate": "£3300 PCM"
+      },
+      "G.00.01": {
+        "bedroom": "3",
+        "floor": "N/A",
+        "internal_area": "1028",
+        "price": "",
+        "status": "待核实 · 新价单未列"
+      },
+      "J.01.13": {
+        "bedroom": "1",
+        "floor": "1",
+        "internal_area": "537",
+        "price": "",
+        "status": "RESERVED"
+      },
+      "J.02.13": {
+        "bedroom": "1",
+        "floor": "2",
+        "internal_area": "538",
+        "price": "",
+        "status": "RESERVED"
+      },
+      "G.00.02": {
+        "bedroom": "3",
+        "floor": "N/A",
+        "internal_area": "1027",
+        "price": "",
+        "status": "RESERVED"
+      }
+    }
+  },
+  "450": {
+    "project": "WC2B - Chapter House · chapter house",
+    "source": "CBRE · 网盘修改 2026-06-29 · Chapter House",
+    "label": "2026-06-29",
+    "notice": "CBRE · 网盘修改 2026-06-29，列价 2 套。G.03（一房）和 1.06（开间）均为 £795,000。",
+    "changes": {
+      "1.06": {
+        "bedroom": "Studio",
+        "floor": "1st",
+        "internal_area": "452",
+        "price": "795000",
+        "status": "Available",
+        "rent_estimate": "£750 pw"
+      },
+      "G.03": {
+        "bedroom": "1",
+        "floor": "Grd",
+        "internal_area": "556",
+        "price": "795000",
+        "status": "Available",
+        "rent_estimate": "£800 pw"
+      },
+      "G.05": {
+        "bedroom": "2",
+        "floor": "G/LG",
+        "internal_area": "1353",
+        "price": "",
+        "status": "SOLD"
+      },
+      "1.02": {
+        "status": "SOLD",
+        "price": ""
+      },
+      "1.07": {
+        "status": "SOLD",
+        "price": ""
+      }
+    }
+  },
+  "502": {
+    "project": "W4 - Chiswick Green · chiswick green",
+    "source": "JLL · 价单 2026-11 · Chiswick Green",
+    "label": "2026-11",
+    "notice": "JLL · 价单 2026-11，列价 12 套。A902、B002、B405 新列价。B002 为营销中心，A1001、A1002、B502 为展示房，交付条件请另询。A103、A703、A1003、B304 已预订。",
+    "changes": {
+      "B001": {
+        "bedroom": "1",
+        "floor": "G",
+        "internal_area": "681",
+        "price": "599000",
+        "status": "Available",
+        "service_charge": "£5.70 psf",
+        "tenure": "999 years",
+        "ground_rent": "Peppercorn"
+      },
+      "B502*": {
+        "bedroom": "1",
+        "floor": "5th",
+        "internal_area": "579",
+        "price": "599000",
+        "status": "Available",
+        "service_charge": "£5.70 psf",
+        "tenure": "999 years",
+        "ground_rent": "Peppercorn"
+      },
+      "A1001": {
+        "bedroom": "1",
+        "floor": "10th",
+        "internal_area": "540",
+        "price": "699000",
+        "status": "Available",
+        "service_charge": "£5.73 psf",
+        "tenure": "999 years",
+        "ground_rent": "Peppercorn"
+      },
+      "A305": {
+        "bedroom": "1",
+        "floor": "3rd",
+        "internal_area": "698",
+        "price": "749999",
+        "status": "Available",
+        "service_charge": "£5.73 psf",
+        "tenure": "999 years",
+        "ground_rent": "Peppercorn"
+      },
+      "A1002": {
+        "bedroom": "1",
+        "floor": "10th",
+        "internal_area": "668",
+        "price": "799000",
+        "status": "Available",
+        "service_charge": "£5.73 psf",
+        "tenure": "999 years",
+        "ground_rent": "Peppercorn"
+      },
+      "B401": {
+        "bedroom": "2",
+        "floor": "4th",
+        "internal_area": "753",
+        "price": "890000",
+        "status": "Available",
+        "service_charge": "£5.70 psf",
+        "tenure": "999 years",
+        "ground_rent": "Peppercorn"
+      },
+      "B304*": {
+        "bedroom": "2",
+        "floor": "3rd",
+        "internal_area": "829",
+        "price": "",
+        "status": "RESERVED"
+      },
+      "B305": {
+        "bedroom": "2",
+        "floor": "3rd",
+        "internal_area": "830",
+        "price": "900000",
+        "status": "Available",
+        "service_charge": "£5.70 psf",
+        "tenure": "999 years",
+        "ground_rent": "Peppercorn"
+      },
+      "A103*": {
+        "bedroom": "2",
+        "floor": "1st",
+        "internal_area": "889",
+        "price": "",
+        "status": "RESERVED"
+      },
+      "B404": {
+        "bedroom": "2",
+        "floor": "4th",
+        "internal_area": "829",
+        "price": "925000",
+        "status": "Available",
+        "service_charge": "£5.70 psf",
+        "tenure": "999 years",
+        "ground_rent": "Peppercorn"
+      },
+      "A403": {
+        "bedroom": "2",
+        "floor": "4th",
+        "internal_area": "798",
+        "price": "970000",
+        "status": "Available",
+        "service_charge": "£5.73 psf",
+        "tenure": "999 years",
+        "ground_rent": "Peppercorn"
+      },
+      "A703": {
+        "bedroom": "2",
+        "floor": "7th",
+        "internal_area": "798",
+        "price": "",
+        "status": "RESERVED"
+      },
+      "A902": {
+        "bedroom": "1",
+        "floor": "9",
+        "internal_area": "668",
+        "price": "789000",
+        "status": "Available",
+        "service_charge": "£5.73 psf",
+        "tenure": "999 years",
+        "ground_rent": "Peppercorn"
+      },
+      "B002**": {
+        "bedroom": "1",
+        "floor": "G",
+        "internal_area": "684",
+        "price": "599000",
+        "status": "Available",
+        "service_charge": "£5.70 psf",
+        "tenure": "999 years",
+        "ground_rent": "Peppercorn"
+      },
+      "B405": {
+        "bedroom": "2",
+        "floor": "4",
+        "internal_area": "830",
+        "price": "925000",
+        "status": "Available",
+        "service_charge": "£5.70 psf",
+        "tenure": "999 years",
+        "ground_rent": "Peppercorn"
+      },
+      "A1003": {
+        "bedroom": "2",
+        "floor": "10",
+        "internal_area": "798",
+        "price": "",
+        "status": "RESERVED"
+      }
+    }
+  },
+  "1269": {
+    "project": "SW1 - The Broadway-Completed · the broadway",
+    "source": "Savills · 价单 2026-10 · The Broadway",
+    "label": "2026-10",
+    "notice": "Savills · 价单 2026-10，列价 16 套。文件名标为 11 月，正文为 10 月，以正文为准。",
+    "changes": {}
+  },
+  "1081": {
+    "project": "E8 - Smokehaus · smokehaus march",
+    "source": "Savills · 价单 2026-08 · Smokehaus",
+    "label": "2026-08",
+    "notice": "Savills · 价单 2026-08，列价 2 套。5.2、6.2 分别为 £600,000、£625,000。",
+    "changes": {}
+  },
+  "1190": {
+    "project": "EC2A - The Stage · the stage",
+    "source": "Savills · 价单 2026-09-29 · The Stage",
+    "label": "2026-09-29",
+    "notice": "Savills · 价单 2026-09-29，列价 7 套。404、1512、1908 已预订。",
+    "changes": {}
+  },
+  "1184": {
+    "project": "TW9 - Richmond Square · main",
+    "source": "Savills · 价单 2026-11 · Richmond Square",
+    "label": "2026-11",
+    "notice": "Savills · 价单 2026-11，列价 23 套。合并两份 11 月价单，5 月分栋记录仅供历史查询。",
+    "changes": {},
+    "supersedes": [
+      499,
+      500
+    ]
+  },
+  "487": {
+    "project": "SE1 - Pinks Mews · pinks mews",
+    "source": "CBRE · Pinks Mews · 2026-02-05",
+    "label": "2026-02-05",
+    "notice": "CBRE 文件于 2 月 5 日修改。W2 两房 1,195 ft²，列价 £1,299,999，价单标注 Available。租金未注明周期。",
+    "changes": {
+      "W2": {
+        "floor": "G/LG",
+        "bedroom": "2",
+        "price": "1299999",
+        "internal_area": "1195",
+        "rent_estimate": ""
+      }
+    }
+  },
+  "519": {
+    "project": "EC1 - The Arc - Est. Completion Q2 2023 · the arc",
+    "source": "Savills · 2025-12-09 · The Arc",
+    "label": "2025-12-09",
+    "notice": "供应待核。仅查到 2025 年 12 月 9 日价单。历史报价不计入当前在售。",
+    "changes": {
+      "21.02": {
+        "bedroom": "3",
+        "floor": "21",
+        "internal_area": "1837",
+        "price": "",
+        "status": "待核实 · 供应"
+      }
+    },
+    "pending": true
+  },
+  "554": {
+    "project": "EC3 - The Haydon - Completed · the haydon savills",
+    "source": "Savills · 2026-01-29 · The Haydon",
+    "label": "2026-01-29",
+    "notice": "供应待核。现有 1 月价单，尚未查到更新版。历史报价不计入当前在售。",
+    "changes": {
+      "14.03": {
+        "bedroom": "3",
+        "floor": "14",
+        "internal_area": "1480",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "14.01": {
+        "bedroom": "3",
+        "floor": "14",
+        "internal_area": "1380",
+        "price": "",
+        "status": "待核实 · 供应"
+      }
+    },
+    "pending": true
+  },
+  "383": {
+    "project": "E14 - Landmark Pinnacle · landmark pinnacle",
+    "source": "JLL · 2026-04 · Landmark Pinnacle",
+    "label": "2026-04",
+    "notice": "供应待核。JLL 链接早于 4 月存档。历史报价不计入当前在售。",
+    "changes": {
+      "59.12": {
+        "bedroom": "Studio",
+        "floor": "59",
+        "internal_area": "455",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "60.12": {
+        "bedroom": "Studio",
+        "floor": "60",
+        "internal_area": "456",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "61.12": {
+        "bedroom": "Studio",
+        "floor": "61",
+        "internal_area": "456",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "63.12": {
+        "bedroom": "Studio",
+        "floor": "63",
+        "internal_area": "456",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "64.12": {
+        "bedroom": "Studio",
+        "floor": "64",
+        "internal_area": "446",
+        "price": "",
+        "status": "待核实 · 供应"
+      }
+    },
+    "pending": true,
+    "replace_truncated": true
+  },
+  "445": {
+    "project": "SW11 - One Clapham Junction - Completion  from Q1-Q3 2025 · ocj combined 03 03",
+    "source": "JLL · 03.03 · One Clapham Junction",
+    "label": "03.03",
+    "notice": "供应待核。JLL 链接早于 3 月存档，未覆盖全部楼栋。历史报价不计入当前在售。",
+    "changes": {
+      "07.01.02": {
+        "bedroom": "1",
+        "floor": "1",
+        "internal_area": "539",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3D.00.01": {
+        "bedroom": "1",
+        "floor": "0",
+        "internal_area": "571",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3B.01.05": {
+        "bedroom": "1",
+        "floor": "1",
+        "internal_area": "624",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3A.01.06": {
+        "bedroom": "1",
+        "floor": "1",
+        "internal_area": "549",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3B.01.04": {
+        "bedroom": "1",
+        "floor": "1",
+        "internal_area": "546",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3A.01.04": {
+        "bedroom": "1",
+        "floor": "1",
+        "internal_area": "576",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3A.01.02": {
+        "bedroom": "1",
+        "floor": "1",
+        "internal_area": "632",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3A.01.08": {
+        "bedroom": "1",
+        "floor": "1",
+        "internal_area": "596",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3A.02.02": {
+        "bedroom": "1",
+        "floor": "2",
+        "internal_area": "632",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3A.02.08": {
+        "bedroom": "1",
+        "floor": "2",
+        "internal_area": "600",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3A.03.04": {
+        "bedroom": "1",
+        "floor": "3",
+        "internal_area": "576",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3B.02.05": {
+        "bedroom": "1",
+        "floor": "2",
+        "internal_area": "624",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3A.03.08": {
+        "bedroom": "1",
+        "floor": "3",
+        "internal_area": "600",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3B.03.05": {
+        "bedroom": "1",
+        "floor": "3",
+        "internal_area": "624",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3B.07.04": {
+        "bedroom": "1",
+        "floor": "7",
+        "internal_area": "546",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "08.09.03": {
+        "bedroom": "1",
+        "floor": "9",
+        "internal_area": "570",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3A.07.03": {
+        "bedroom": "1",
+        "floor": "7",
+        "internal_area": "576",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3B.06.05": {
+        "bedroom": "1",
+        "floor": "6",
+        "internal_area": "624",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3B.07.05": {
+        "bedroom": "1",
+        "floor": "7",
+        "internal_area": "624",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3A.06.04": {
+        "bedroom": "1",
+        "floor": "6",
+        "internal_area": "553",
+        "price": "",
+        "status": "待核实 · 供应"
+      },
+      "3A.07.04": {
+        "bedroom": "1",
+        "floor": "7",
+        "internal_area": "553",
+        "price": "",
+        "status": "待核实 · 供应"
+      }
+    },
+    "pending": true,
+    "replace_truncated": true
+  }
+}
