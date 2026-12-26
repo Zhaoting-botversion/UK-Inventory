@@ -1,0 +1,10 @@
+{
+  "base_database_sha256": "4607392fbfd6810263692ad96260d4a8f52a796ea6abd74390d5bd03a939a66b",
+  "database_sha256": "0fbd72e827427653809f836b56dc3982340d22f6c8c1270c77fe3639493d474d",
+  "compressed_sha256": "d15af9d708b6fc3c11567b5d3b210b823385f4b919ae0a34937957ffe35dedbd",
+  "compressed_file": "inventory_bundles/alice_20261225/inventory_units.sqlite.gz",
+  "database_bytes": 5476352,
+  "source_files": 17,
+  "source_records": 337,
+  "source_received": "2026-12-25"
+}

@@ -48,7 +48,67 @@ def write_project_page(project_name: str, body: bytes) -> None:
         write_page(encoded_path, body)
 
 
+
+def prepare_inventory_bundle() -> None:
+    """Load the verified binary bundle only over its exact prior database."""
+    import gzip, hashlib, json, sqlite3
+    root = Path(__file__).resolve().parent
+    manifest_path = root / "inventory_bundle.json"
+    if not manifest_path.exists():
+        return
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    database = root / "inventory_units.sqlite"
+    existing = hashlib.sha256(database.read_bytes()).hexdigest() if database.exists() else ""
+    if existing == manifest["database_sha256"]:
+        return
+    if existing and existing != manifest["base_database_sha256"]:
+        return  # A later ordinary database publication takes precedence.
+    compressed = (root / manifest["compressed_file"]).read_bytes()
+    if hashlib.sha256(compressed).hexdigest() != manifest["compressed_sha256"]:
+        raise ValueError("Inventory bundle checksum mismatch")
+    content = gzip.decompress(compressed)
+    if len(content) != manifest["database_bytes"] or hashlib.sha256(content).hexdigest() != manifest["database_sha256"]:
+        raise ValueError("Inventory database checksum mismatch")
+    pending = root / "inventory_units.bundled.sqlite"
+    pending.write_bytes(content)
+    conn = sqlite3.connect(pending)
+    try:
+        if conn.execute("PRAGMA integrity_check").fetchone()[0] != "ok":
+            raise ValueError("Invalid inventory database")
+    finally:
+        conn.close()
+    pending.replace(database)
+
+
+def prepare_public_price_update() -> None:
+    """Apply only the explicitly approved public price/document patch."""
+    import json, hashlib
+    root = Path(__file__).resolve().parent
+    patch_file = root / "public_price_updates" / "alice_20261225.json"
+    patch = json.loads(patch_file.read_text(encoding="utf-8"))
+    state_file = root / "drive_state.json"
+    if hashlib.sha256(state_file.read_bytes()).hexdigest() != patch["base_catalog_sha256"]:
+        return  # Do not restore this batch's old links over a later publication.
+    state = json.loads(state_file.read_text(encoding="utf-8"))
+    for name, update in patch["projects"].items():
+        project = state["projects"][name]
+        archive_names = set(update["archive_names"])
+        new_names = {item["file"] for item in update["latest_files"]}
+        current = project.get("latest_files", [])
+        old = project.setdefault("old_files", [])
+        for item in current:
+            if item["file"] in archive_names and not any(x.get("file") == item["file"] for x in old):
+                old.append(item)
+        project["latest_files"] = [item for item in current if item["file"] not in archive_names | new_names] + update["latest_files"]
+        if update.get("public_notice"):
+            project["public_notice"] = update["public_notice"]
+    state["published_at"] = patch["published_at"]
+    state_file.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
 def main() -> None:
+    prepare_inventory_bundle()
+    prepare_public_price_update()
     if SITE_DIR.exists():
         shutil.rmtree(SITE_DIR)
     SITE_DIR.mkdir(parents=True)

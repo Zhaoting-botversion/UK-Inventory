@@ -1,0 +1,211 @@
+{
+  "batch": "alice_20261225",
+  "base_catalog_sha256": "b6d7281e23b5013786a9c62f8479dcebc76d78c7da8f23bd9e383582e665f3c4",
+  "published_at": "2026-12-26T14:55:01",
+  "projects": {
+    "SW19 - Lombard Square": {
+      "archive_names": [
+        "Myro House at Lombard Square - Master Price List 07.12.2026__ (1).pdf",
+        "Opal House at Lombard Square - Master Price List 07.12.2026.pdf",
+        "Rosa House at Lombard Square - Master Price List 07.12.2026.pdf"
+      ],
+      "latest_files": [
+        {
+          "file": "Myro House at Lombard Square - Master Price List 25.12.2026.pdf",
+          "file_id": "b06e73e60df8484c2a506f40e438f8fbdf628f87ff5e71fd4a469cd909f623cc",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1y5yb0jeYpfHpsAjqglrJT5yYI68CwEqM/b06e73e60df8484c2a506f40e438f8fbdf628f87ff5e71fd4a469cd909f623cc.pdf",
+          "price_date": "2026-12-25",
+          "date_precision": "day"
+        },
+        {
+          "file": "Opal House at Lombard Square - Master Price List 25.12.2026.pdf",
+          "file_id": "f6604c022e512b744e9c86f42d0de7a4d414dff37cdfcadff10c41e2abd2ed64",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/11biAP1M05TAXD_cLFDalIlQp6w_JxI8S/f6604c022e512b744e9c86f42d0de7a4d414dff37cdfcadff10c41e2abd2ed64.pdf",
+          "price_date": "2026-12-25",
+          "date_precision": "day"
+        },
+        {
+          "file": "Rosa House at Lombard Square - Master Price List 25.12.2026.pdf",
+          "file_id": "9d2001ade1f4289f0c16d6d1f0298ec399d16412b46ddc5f8231fcc202b5b950",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1EwUEJYKh8Z0c7DGer4XwZV4zsLYFUjzX/9d2001ade1f4289f0c16d6d1f0298ec399d16412b46ddc5f8231fcc202b5b950.pdf",
+          "price_date": "2026-12-25",
+          "date_precision": "day"
+        }
+      ],
+      "public_notice": "Myro、Opal、Rosa正文日期2026-12-25。Myro 7.1-04-03和Rosa 4.1-07-04原文标可售但报价为空，价格及库存待开发商确认，不沿用旧报价；On Hold行的物业费和租金不是售价。Fero本次仅改日期、内容未变，保留原入库版本。"
+    },
+    "RM9 - Eastbrook Village": {
+      "archive_names": [
+        "Eastbrook Village Price List 13.12.26.pdf"
+      ],
+      "latest_files": [
+        {
+          "file": "Beech Apartments Price List.pdf",
+          "file_id": "3d7f2a9c4588f0f3e2bee9500280e3b7d9e605cd82eb269b5f8e2e4cf4783fd3",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1-y_SdAzTHxBsr3yBi62j3wv3_fpRFGFU/3d7f2a9c4588f0f3e2bee9500280e3b7d9e605cd82eb269b5f8e2e4cf4783fd3.pdf",
+          "price_date": "2026-12-25",
+          "date_precision": "undated"
+        },
+        {
+          "file": "EBV Price List.pdf",
+          "file_id": "93cecaf637a11a164f4037e810ca4b0c361fdd05508aec1d8eb6a86702867ddc",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1OzI2b28lgUgeoTkkA6bzTuCmDz0Ix-sz/93cecaf637a11a164f4037e810ca4b0c361fdd05508aec1d8eb6a86702867ddc.pdf",
+          "price_date": "2026-12-25",
+          "date_precision": "undated"
+        }
+      ],
+      "public_notice": "本批Beech Apartments及EBV价单正文未印发行日期；2026-12-25为收到邮件日期，不是开发商确认的价单发行日。保留原文件名，两份价单交叉房源去重；公寓物业费约£2.62 psf，住宅管理费约£0.42 psf，具体价格、库存及费用请确认。"
+    },
+    "SW18 - Wandsworth Mills": {
+      "archive_names": [
+        "CN - WM The Artisan Price list - 13.12.26.pdf"
+      ],
+      "latest_files": [
+        {
+          "file": "CN - WM The Artisan Price list - 23.12.26.pdf",
+          "file_id": "cb3dc848e2dada64f4b2f10b11d9521da8a025c2c7dfa127d7ad6e547a22c70d",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1Mu_Fner2L2bXh672_vE3k_58DPFo9TKa/cb3dc848e2dada64f4b2f10b11d9521da8a025c2c7dfa127d7ad6e547a22c70d.pdf",
+          "price_date": "2026-12-23",
+          "date_precision": "day"
+        }
+      ],
+      "public_notice": "The Artisan普通价单正文日期2026-12-23，交付时间按新版补充。152、163、195同时见于原Your First Home价单，房源只列一次并保留资格及付款条件。原促销价单有效期至2026-12-24，现已过期，促销价格及库存请向开发商确认。"
+    },
+    "HA0 - Grand Union": {
+      "archive_names": [
+        "CN Grand Union - Peninsula House Price List - 11.12.26.pdf"
+      ],
+      "latest_files": [
+        {
+          "file": "CN Grand Union - Peninsula House Price List - 23.12.26.pdf",
+          "file_id": "f6e6629cd68d21aeee3d3415dd2ceba1c02c94ac13abcd2ee0055b814a2252eb",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/15AjGEIn6qHwYUXF-7_A8jWqQa_h7YgTz/f6e6629cd68d21aeee3d3415dd2ceba1c02c94ac13abcd2ee0055b814a2252eb.pdf",
+          "price_date": "2026-12-23",
+          "date_precision": "day"
+        }
+      ],
+      "public_notice": ""
+    },
+    "NW9 - Silkstream": {
+      "archive_names": [
+        "The Elmont - Exclusive Preview Customer Price List 13.12.26.pdf"
+      ],
+      "latest_files": [
+        {
+          "file": "CN The Elmont - Exclusive Preview Customer Price List 19.12.26.pdf",
+          "file_id": "bed45e3db4de7da964b35d56413004ec5a25bb5f58fca8c2d71b9954487d6151",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/11DVzWarRepnjQx1ALyeCnMSJVPwITU77/bed45e3db4de7da964b35d56413004ec5a25bb5f58fca8c2d71b9954487d6151.pdf",
+          "price_date": "2026-12-19",
+          "date_precision": "day"
+        }
+      ],
+      "public_notice": ""
+    },
+    "Highcroft": {
+      "archive_names": [
+        "CN-Highcroft - Price List 04.12.26.pdf"
+      ],
+      "latest_files": [
+        {
+          "file": "CN-Highcroft - Price List 23.12.26.pdf",
+          "file_id": "a57a9ec9039061c3f5e0c1c48368020f8444f1b09c623ee50602f4b7e382b940",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1RzOZ7_ToZwpGPKjQghDo9Y5vUkRFkCS4/a57a9ec9039061c3f5e0c1c48368020f8444f1b09c623ee50602f4b7e382b940.pdf",
+          "price_date": "2026-12-23",
+          "date_precision": "filename"
+        }
+      ],
+      "public_notice": "本版正文为2026年12月，原文件名23.12.26保留。280号由预订改为已售；290号在同一文件中出现£970,000与£960,000两个报价，价格待开发商确认，不计入确认可售。"
+    },
+    "UB1 - The Green Quarter": {
+      "archive_names": [
+        "CN-The Green Quarter - Brickfields Customer Pricelist - 13.12.26.pdf",
+        "CN-The Green Quarter - Orien Customer Pricelist - 13.12.26.pdf"
+      ],
+      "latest_files": [
+        {
+          "file": "CN-The Green Quarter - Brickfields Customer Pricelist - 23.12.26.pdf",
+          "file_id": "67250150b4c16fc7590f6b0ba1ca76353d4560e4fbe9ef6e45920cffbc507c06",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1Vmc3yUO4tx53ECboa-x4TodlIRryvfjn/67250150b4c16fc7590f6b0ba1ca76353d4560e4fbe9ef6e45920cffbc507c06.pdf",
+          "price_date": "2026-12-23",
+          "date_precision": "day"
+        },
+        {
+          "file": "CN-The Green Quarter - Orien Customer Pricelist -  23.12.26.pdf",
+          "file_id": "dfdd830ece0dfeb2c1307fd68ae3de8b2c243db3bbe316c1ff60e61f5d7a7881",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1V3waNsM7ixQCBEyEpQwtG9RST5zE5Xzi/dfdd830ece0dfeb2c1307fd68ae3de8b2c243db3bbe316c1ff60e61f5d7a7881.pdf",
+          "price_date": "2026-12-23",
+          "date_precision": "day"
+        }
+      ],
+      "public_notice": "本批Brickfields及Orien正文日期2026-12-23。Brickfields 284及300在新版列为1 Bed、旧版列为Manhattan，按新版记录并保留户型待确认提示；269预订、301恢复报价；Orien 168已售。"
+    },
+    "SG13 - Hertford Locks": {
+      "archive_names": [
+        "Hertford Locks Townhouse CN price list 13.12.26.pdf",
+        "Hertford Overseas CN Pricelist Apartments 13.12.26.pdf"
+      ],
+      "latest_files": [
+        {
+          "file": "Hertford Locks Townhouse CN price list 23.12.26.pdf",
+          "file_id": "21c5c2fbbd4e784b0fbd4a6a902f4b3237b3034cfe153bbf3299ef1f7db465e7",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1Dy5CqpjGAPWyXest0Eq6H9P6TCZ2ufqq/21c5c2fbbd4e784b0fbd4a6a902f4b3237b3034cfe153bbf3299ef1f7db465e7.pdf",
+          "price_date": "2026-12-23",
+          "date_precision": "day"
+        },
+        {
+          "file": "Hertford Overseas CN Pricelist Apartments 23.12.26.pdf",
+          "file_id": "976dc58e60b2a144207dc2550354af12f97612eeba276d571c16664aca231ae8",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1JwiqpHMtJgKDDNO_tpA2dMfiJMga_Ryf/976dc58e60b2a144207dc2550354af12f97612eeba276d571c16664aca231ae8.pdf",
+          "price_date": "2026-12-23",
+          "date_precision": "day"
+        },
+        {
+          "file": "Hertford Overseas Pricelist Apartments 23.12.26.pdf",
+          "file_id": "f9a2072496395f6f33f8812174693683e7cc4dbb18b4e96bc13da55f5a899dd5",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1HbH4t6XKG1v1deHtJAcSDQzeuekc8rLC/f9a2072496395f6f33f8812174693683e7cc4dbb18b4e96bc13da55f5a899dd5.pdf",
+          "price_date": "2026-12-23",
+          "date_precision": "day"
+        }
+      ],
+      "public_notice": "2026-12-23两份公寓价单（CN渠道版及普通渠道版）房号清单不同，保留两个下载链接；交叉房源只列一次，各版独有房源注明来源，不将另一渠道未列出视为已售。E.5.06原文写Second Floor但房号为5.06，楼层按原文保留，待确认。"
+    },
+    "E1 - London Dock": {
+      "archive_names": [
+        "London Dock G1 - Tranquillity Place 13.12. 26.pdf"
+      ],
+      "latest_files": [
+        {
+          "file": "London Dock G1 - Tranquillity Place 23.12. 26.pdf",
+          "file_id": "39748e0de48d7ac6afd8fd83fec952bb2223a0800a30691316c3963873832b2d",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1CzSU5f9l7A14IVbDMZp3FKiKAkLbcMv2/39748e0de48d7ac6afd8fd83fec952bb2223a0800a30691316c3963873832b2d.pdf",
+          "price_date": "2026-12-23",
+          "date_precision": "day"
+        }
+      ],
+      "public_notice": "G1 Tranquillity Place正文日期2026-12-23。1264号内面积仍印为1,1357 sqft / 126 sqm，数值存在错误，面积待核实，不擅自修正；其他楼栋本批仅改日期，保留已有版本。"
+    },
+    "WD17 - The Exchange Watford": {
+      "archive_names": [
+        "The Exchange Dart House Price List 13.12.2026.pdf",
+        "The_Exchange_Dart_House_Your_First_Home_Price_List_(13.12.2026.).pdf"
+      ],
+      "latest_files": [
+        {
+          "file": "The Exchange Dart House Price List  20.12.2026.pdf",
+          "file_id": "625b6b1939785ec547410ad0937b013d0f92bcdfb9588d0745c060bfaeb2544d",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1nmC-h5aenNK1OEWrtqppGaPXKf9pWr8I/625b6b1939785ec547410ad0937b013d0f92bcdfb9588d0745c060bfaeb2544d.pdf",
+          "price_date": "2026-12-20",
+          "date_precision": "filename"
+        },
+        {
+          "file": "The_Exchange_Dart_House_Your_First_Home_Price_List_(20.12.2026).pdf",
+          "file_id": "4fd1b1d9f422a33e88fc93b28e5e1dd3a2778299a5bb456aa6f87a2ef18643e5",
+          "file_url": "https://zhaoting-botversion.github.io/UK-Inventory/pricelists/1LiIoopvC12o3CHQwI296CBCDQO20EiXQ/4fd1b1d9f422a33e88fc93b28e5e1dd3a2778299a5bb456aa6f87a2ef18643e5.pdf",
+          "price_date": "2026-12-20",
+          "date_precision": "filename"
+        }
+      ],
+      "public_notice": "Dart普通版及Your First Home版文件名日期2026-12-20，正文未印清晰发行日期。04.08普通版£390,000、Your First Home版£410,000；02.04普通版为Reserved，计划版报价£417,250，当前价格及库存待核实。条件版须符合政府公布的资格及计划规则；Early Bird £150，交换合约2.5%、完成支付97.5%。重复房源仅列一次，保留两个版本报价说明。"
+    }
+  }
+}
